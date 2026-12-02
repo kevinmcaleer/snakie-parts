@@ -29,6 +29,7 @@ parts/<id>/
   model.stl        3D model (STL or GLB), if any
   driver.py        a bundled MicroPython driver, if any
 verified.yml       ids of verified parts
+photo-credits.yml  maker photos used with permission (not CC BY)
 hidden.yml         ids taken out of the listings after reports
 index.json         built automatically after every change
 tools/             the checker and index builder
@@ -59,4 +60,4 @@ Open an issue with the part's id and what is wrong: wrong pinout, unsafe driver,
 
 ## Licence
 
-Parts and their photos are shared under [CC BY 4.0](LICENSE.md). By publishing a part you confirm its photos are yours or free to share under that licence. The checker and workflows in `tools/` and `.github/` are MIT, like Snakie.
+Parts and their photos are shared under [CC BY 4.0](LICENSE.md), except the maker photos listed in [photo-credits.yml](photo-credits.yml), which are used with the maker's permission and are not licensed for reuse. By publishing a part you confirm its photos are yours or free to share under that licence. The checker and workflows in `tools/` and `.github/` are MIT, like Snakie.
