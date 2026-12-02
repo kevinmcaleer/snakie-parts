@@ -10,7 +10,8 @@
  * YAML is parsed with aliases capped, files are measured and sniffed, nothing
  * is imported or run.
  *
- * Exit code 0 when every checked folder passes, 1 otherwise. --out writes a
+ * Exit code 0 when every checked part passes, 1 otherwise. Whether the pull
+ * request may be merged automatically is printed as a note, not a failure. --out writes a
  * JSON summary the trusted auto-merge job reads (as data, never as code).
  */
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync, openSync, readSync, closeSync } from 'node:fs'
@@ -110,7 +111,11 @@ if (single && !single.ok) {
 if (openLimit > MAX_OPEN) {
   general.push(`You have ${openLimit} parts waiting. Up to ${MAX_OPEN} can wait at once; the next one is checked when one of them is merged.`)
 }
-const ok = results.every((r) => r.ok) && general.length === 0
+// Only problems IN a part fail the check. Whether the pull request can be
+// merged automatically (one part folder, author's queue) is the merge job's
+// call, which it re-derives from the API; here those are notes, so a
+// maintainer's own pull request goes green when its parts are fine.
+const ok = results.every((r) => r.ok)
 const summary = { ok, single, folders: results, general }
 if (out) writeFileSync(out, JSON.stringify(summary, null, 2))
 
@@ -118,6 +123,6 @@ for (const r of results) {
   console.log(`${r.ok ? '✓' : '✗'} ${r.folder}`)
   for (const p of r.problems) console.log(`    ${p.message}`)
 }
-for (const g of general) console.log(`✗ ${g}`)
+for (const g of general) console.log(`• ${g}`)
 console.log(ok ? `\nAll ${results.length} part(s) passed.` : '\nSome checks did not pass.')
 process.exit(ok ? 0 : 1)

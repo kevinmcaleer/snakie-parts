@@ -95,6 +95,14 @@ for (const f of result?.folders ?? []) {
 if (CONCLUSION !== 'success' && lines.length === 0) {
   lines.push('The check did not finish. Push again to re-run it, or ask a maintainer.')
 }
-comment(['Your part is not in the catalogue yet. Here is what to change:', '', ...lines.map((l) => `- ${l}`), '',
-  'Fix these in Snakie and publish again: this pull request updates and is checked again.'].join('\n'))
+// When the part itself passed and only the shape of the pull request (or the
+// author's queue) holds it back, there is nothing for the contributor to fix.
+const partProblems = (result?.folders ?? []).some((f) => (f.problems ?? []).length > 0)
+const fixable = partProblems || CONCLUSION !== 'success'
+comment(
+  fixable
+    ? ['Your part is not in the catalogue yet. Here is what to change:', '', ...lines.map((l) => `- ${l}`), '',
+        'Fix these in Snakie and publish again: this pull request updates and is checked again.'].join('\n')
+    : ['This is waiting for a maintainer:', '', ...lines.map((l) => `- ${l}`)].join('\n')
+)
 console.log(lines.join('\n'))

@@ -68,3 +68,79 @@ raspberry-pi-zero-2w:
   credit: "Photo © Raspberry Pi"
   permission: "Used with permission from Raspberry Pi (granted to Kev McAleer, 2026-12)"
   files: [image.png]
+arduino-motor-shield-rev3:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+arduino-nano-esp32:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.webp]
+arduino-uno-q:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+arduino-uno-r3:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+arduino-uno-r4-minima:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+arduino-uno-r4-wifi:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+modulino-buttons:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png, rear.png]
+modulino-buzzer:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-distance:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-joystick:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png, rear.jpg]
+modulino-knob:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-latch-relay:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-led-matrix:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-light:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.png, rear.png]
+modulino-motors:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-movement:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-pixels:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-thermo:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
+modulino-vibro:
+  credit: "Photo © Arduino"
+  permission: "Used with permission from Arduino (granted to Kev McAleer, 2026-12)"
+  files: [image.jpg, rear.jpg]
