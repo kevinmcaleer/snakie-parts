@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-02T21:52:32.238Z",
+ "built": "2026-12-02T21:53:41.280Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -755,6 +755,35 @@
     "sts3215",
     "motor",
     "serial"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "fundumoto-motor-shield",
+   "name": "FunduMoto L298P Motor Shield",
+   "tier": "community",
+   "score": {
+    "done": 7,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Arduino UNO shield with an L298P dual H-bridge: two DC motors (2 A each) on D10-D13, plus servo, ultrasonic, Bluetooth, RGB LED, buzzer and sensor headers.",
+   "manufacturer": "Keyes",
+   "family": "Motor driver",
+   "tags": [
+    "arduino",
+    "uno",
+    "shield",
+    "motor-driver",
+    "l298p",
+    "h-bridge",
+    "fundumoto",
+    "keyes"
    ],
    "image": "image.png"
   },
