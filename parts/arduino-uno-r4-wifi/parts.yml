@@ -18,6 +18,8 @@ voltage: 5V
 partNumber: ABX00087
 version: 0.1.0
 mcu: RA4M1
+# Snakie can wire this board and drop shields on it, but it cannot run MicroPython.
+micropython: false
 pcbColor: "#074975"
 footprint: uno
 aspect: 0.7778
