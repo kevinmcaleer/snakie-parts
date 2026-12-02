@@ -43,7 +43,7 @@ Every pull request is checked by **Check part**, which runs with a read-only tok
 - the part passes every check,
 - its author has at most 3 parts waiting.
 
-Anything else waits for a person. The checks:
+Anything else waits for a person: its check still goes green when its parts pass, and the merge job leaves a note saying it is waiting for a maintainer. The checks:
 
 - `parts.yml` has a name and at least one pin, and its `id` matches the folder name
 - file names are plain, at most one folder deep, and of an allowed type (photos, STL/GLB, YAML, Markdown, `.py`/`.mpy`, JSON, text)
