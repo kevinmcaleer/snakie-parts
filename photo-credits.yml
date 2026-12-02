@@ -1,0 +1,70 @@
+# Photos in this catalogue that are NOT under CC BY 4.0.
+#
+# These photos belong to the part's maker and are used in Snakie with the
+# maker's permission, given to Kev McAleer in December 2026. They are not
+# licensed for reuse by others: the CC BY 4.0 licence on this catalogue does
+# not cover them. Ask the maker before using them anywhere else.
+# The part data around them (pins, sizes, help text) is still CC BY 4.0.
+#
+# Only the maintainer can change this file (see .github/CODEOWNERS).
+
+adafruit-feather-esp32-v2:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+adafruit-feather-esp32s3:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+adafruit-feather-nrf52840:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+adafruit-feather-rp2040:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+adafruit-itsybitsy-rp2040:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+adafruit-qt-py-rp2040:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png, rear.png]
+bno055:
+  credit: "Photo © Adafruit"
+  permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+pimoroni-pico-lipo-2:
+  credit: "Photo © Pimoroni"
+  permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+pimoroni-pico-lipo-2-xl-w:
+  credit: "Photo © Pimoroni"
+  permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+servo2040:
+  credit: "Photo © Pimoroni"
+  permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+tiny2350:
+  credit: "Photo © Pimoroni"
+  permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+pico:
+  credit: "Photo © Raspberry Pi"
+  permission: "Used with permission from Raspberry Pi (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+pico-w:
+  credit: "Photo © Raspberry Pi"
+  permission: "Used with permission from Raspberry Pi (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+pico2w:
+  credit: "Photo © Raspberry Pi"
+  permission: "Used with permission from Raspberry Pi (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+raspberry-pi-zero-2w:
+  credit: "Photo © Raspberry Pi"
+  permission: "Used with permission from Raspberry Pi (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
