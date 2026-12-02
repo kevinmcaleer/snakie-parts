@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-02T15:22:59.636Z",
+ "built": "2026-12-02T21:52:32.238Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -318,6 +318,35 @@
    "image": "image.png"
   },
   {
+   "id": "arduino-motor-shield-rev3",
+   "name": "Arduino Motor Shield Rev3",
+   "tier": "community",
+   "score": {
+    "done": 7,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Arduino's official L298P motor shield: two DC motors (2 A each) or one stepper, with current sensing, brakes and TinkerKit connectors.",
+   "manufacturer": "Arduino",
+   "family": "Motor driver",
+   "tags": [
+    "arduino",
+    "uno",
+    "shield",
+    "motor-driver",
+    "l298p",
+    "h-bridge",
+    "stepper",
+    "tinkerkit"
+   ],
+   "image": "image.png"
+  },
+  {
    "id": "arduino-nano-esp32",
    "name": "Arduino Nano ESP32",
    "tier": "verified",
@@ -334,6 +363,117 @@
    "manufacturer": "Arduino",
    "family": "Microcontroller",
    "image": "image.jpg"
+  },
+  {
+   "id": "arduino-uno-q",
+   "name": "Arduino UNO Q",
+   "tier": "community",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "UNO Q: a Qualcomm QRB2210 Linux computer and an STM32U585 microcontroller on one UNO board, with 3.3 V I/O (5 V tolerant except A0/A1), an 8x13 LED matrix, Qwiic and USB-C.",
+   "manufacturer": "Arduino",
+   "family": "Microcontroller",
+   "tags": [
+    "arduino",
+    "uno",
+    "stm32u585",
+    "qrb2210",
+    "linux",
+    "wifi",
+    "bluetooth",
+    "qwiic",
+    "3v3"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "arduino-uno-r3",
+   "name": "Arduino UNO R3",
+   "tier": "community",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "The classic Arduino UNO: ATmega328P at 5 V, 14 digital I/O (6 PWM), 6 analog inputs, USB-B and a barrel jack.",
+   "manufacturer": "Arduino",
+   "family": "Microcontroller",
+   "tags": [
+    "arduino",
+    "uno",
+    "atmega328p",
+    "avr",
+    "5v"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "arduino-uno-r4-minima",
+   "name": "Arduino UNO R4 Minima",
+   "tier": "community",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "UNO R4 Minima: Renesas RA4M1 (Arm Cortex-M4, 48 MHz) with 5 V I/O, 14 digital I/O, 6 analog inputs (A0 doubles as a DAC), USB-C and a barrel jack.",
+   "manufacturer": "Arduino",
+   "family": "Microcontroller",
+   "tags": [
+    "arduino",
+    "uno",
+    "ra4m1",
+    "renesas",
+    "5v"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "arduino-uno-r4-wifi",
+   "name": "Arduino UNO R4 WiFi",
+   "tier": "community",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "UNO R4 WiFi: Renesas RA4M1 (Arm Cortex-M4) with 5 V I/O plus an ESP32-S3 for Wi-Fi/Bluetooth, a 12x8 LED matrix, a Qwiic connector, USB-C and a barrel jack.",
+   "manufacturer": "Arduino",
+   "family": "Microcontroller",
+   "tags": [
+    "arduino",
+    "uno",
+    "ra4m1",
+    "esp32-s3",
+    "wifi",
+    "bluetooth",
+    "qwiic",
+    "5v"
+   ],
+   "image": "image.png"
   },
   {
    "id": "bench-psu",
