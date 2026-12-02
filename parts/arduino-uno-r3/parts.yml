@@ -15,6 +15,8 @@ voltage: 5V
 partNumber: A000066
 version: 0.1.1
 mcu: ATmega328P
+# Snakie can wire this board and drop shields on it, but it cannot run MicroPython.
+micropython: false
 pcbColor: "#00878f"
 footprint: uno
 aspect: 0.7778

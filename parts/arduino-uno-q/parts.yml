@@ -19,6 +19,8 @@ voltage: 3.3V
 partNumber: ABX00162
 version: 0.1.1
 mcu: STM32U585
+# Snakie can wire this board and drop shields on it, but it cannot run MicroPython.
+micropython: false
 pcbColor: "#182b47"
 footprint: uno
 aspect: 0.7778
