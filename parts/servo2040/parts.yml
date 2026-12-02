@@ -1,0 +1,1065 @@
+id: servo2040
+name: Pimoroni Servo 2040
+description: RP2040 18-channel servo controller with current sensing, 6 sensor inputs and a Qw/ST connector
+manufacturer: Pimoroni
+family: Microcontroller
+tags:
+- rp2040
+- servo
+- motor
+- robotics
+- pimoroni
+pinSpacing: 2.54
+voltage: 3.3V
+partNumber: PIM613
+version: 0.1.24
+mcu: RP2040
+pcbColor: '#12181f'
+aspect: 1.476
+dimensions:
+  width: 62.2
+  height: 42
+shape:
+  kind: rect
+  cornerRadius: 0
+headers:
+- edge: left
+  pins:
+  - name: S5
+    type: io
+    number: 5
+    gpio: 4
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.2860378881628041
+    y: 0.14747292378722665
+    group: grp-7q4b7cy
+  - name: S6
+    type: io
+    number: 6
+    gpio: 5
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.32578898519710425
+    y: 0.14764106872567648
+    group: grp-g1t15fs
+  - name: S4
+    type: io
+    number: 4
+    gpio: 3
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.24881737463748532
+    y: 0.14747292378722665
+    group: grp-idk0mpn
+  - name: S3
+    type: io
+    number: 3
+    gpio: 2
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.21427769529379595
+    y: 0.14786943859325988
+    group: grp-x8zl6s2
+  - name: S2
+    type: io
+    number: 2
+    gpio: 1
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.17388334181265375
+    y: 0.14784847928702924
+    group: grp-pynihf8
+  - name: S1
+    type: io
+    number: 1
+    gpio: 0
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.13511306302516146
+    y: 0.14782044289833954
+    group: grp-wa5n0k2
+  - name: S7
+    type: io
+    number: 7
+    gpio: 6
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.3954155132361286
+    y: 0.14764106872567648
+    group: grp-ethxa0b
+  - name: S8
+    type: io
+    number: 8
+    gpio: 7
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.4336502073103842
+    y: 0.14747292378722665
+    group: grp-9p2t4l2
+  - name: S9
+    type: io
+    number: 9
+    gpio: 8
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.47176757178120937
+    y: 0.14747292378722665
+    group: grp-m4gq5id
+  - name: 5V
+    type: pwr
+    shape: round
+    x: 0.24356443405151368
+    y: 0.9726497510274251
+  - name: GND
+    type: gnd
+    shape: round
+    x: 0.28153549007415773
+    y: 0.9662265428373548
+  - name: 3v3
+    type: pwr
+    shape: round
+    x: 0.3195485800806682
+    y: 0.9724979743675962
+  - name: SDA
+    type: io
+    gpio: 20
+    capabilities:
+    - digital
+    - i2c
+    signals:
+      i2c: SDA
+    shape: round
+    x: 0.3577452885437013
+    y: 0.966508804830158
+  - name: SCL
+    type: io
+    gpio: 21
+    capabilities:
+    - digital
+    - i2c
+    signals:
+      i2c: SCL
+    shape: round
+    x: 0.395532842839559
+    y: 0.9724979743675962
+  - name: GND
+    type: gnd
+    shape: round
+    x: 0.4711612942728679
+    y: 0.9741392739407346
+  - name: SWCLK
+    type: other
+    shape: round
+    x: 0.6246033474627444
+    y: 0.972402364856426
+  - name: SWDIO
+    type: other
+    shape: round
+    x: 0.6628859827720641
+    y: 0.96785859395447
+  - name: GND
+    type: gnd
+    shape: round
+    x: 0.7001735364499408
+    y: 0.9730737310388485
+  - name: GND
+    type: gnd
+    shape: round
+    x: 0.7762116056897481
+    y: 0.9741392739407346
+  - name: GND
+    type: gnd
+    shape: round
+    x: 0.8534770007095337
+    y: 0.9722116888164082
+  - name: RST
+    type: other
+    shape: round
+    x: 0.7382632370915732
+    y: 0.9674784025211562
+  - name: BOOT
+    type: other
+    shape: round
+    x: 0.8146339777852376
+    y: 0.9685386077003028
+  - name: V5
+    type: pwr
+    rotation: 90
+    x: 0.2860378881628041
+    y: 0.08562790337024585
+    group: grp-7q4b7cy
+  - name: G5
+    type: gnd
+    rotation: 0
+    x: 0.2860378881628041
+    y: 0.023782882953265055
+    group: grp-7q4b7cy
+  - name: V6
+    type: pwr
+    rotation: 90
+    x: 0.32553167778379455
+    y: 0.08562790337024585
+    group: grp-g1t15fs
+  - name: G6
+    type: gnd
+    rotation: 90
+    x: 0.32578898519710425
+    y: 0.023782882953265055
+    group: grp-g1t15fs
+  - name: V4
+    type: pwr
+    rotation: 90
+    x: 0.24881737463748532
+    y: 0.08562790337024585
+    group: grp-idk0mpn
+  - name: G4
+    type: gnd
+    rotation: 90
+    x: 0.24870006981327417
+    y: 0.023782882953265055
+    group: grp-idk0mpn
+  - name: V3
+    type: pwr
+    rotation: 90
+    x: 0.21427769529379595
+    y: 0.08730457376369569
+    group: grp-x8zl6s2
+  - name: G3
+    type: gnd
+    rotation: 90
+    x: 0.21427769529379595
+    y: 0.024870210436082136
+    group: grp-x8zl6s2
+  - name: V2
+    type: pwr
+    rotation: 90
+    x: 0.1740006466368649
+    y: 0.08600345887004844
+    group: grp-pynihf8
+  - name: G2
+    type: gnd
+    rotation: 90
+    x: 0.1740006466368649
+    y: 0.024158438453067647
+    group: grp-pynihf8
+  - name: V1
+    type: pwr
+    rotation: 90
+    x: 0.13511306302516146
+    y: 0.08597542248135874
+    group: grp-wa5n0k2
+  - name: G1
+    type: gnd
+    rotation: 90
+    x: 0.13511306302516146
+    y: 0.024130402064377943
+    group: grp-wa5n0k2
+  - name: V7
+    type: pwr
+    x: 0.3954155132361286
+    y: 0.08579604830869568
+    group: grp-ethxa0b
+  - name: G7
+    type: gnd
+    x: 0.3954155132361286
+    y: 0.023951027891714882
+    group: grp-ethxa0b
+  - name: V8
+    type: pwr
+    x: 0.4336502073103842
+    y: 0.08562790337024585
+    group: grp-9p2t4l2
+  - name: G8
+    type: gnd
+    x: 0.4336502073103842
+    y: 0.023782882953265055
+    group: grp-9p2t4l2
+  - name: V9
+    type: pwr
+    x: 0.47176757178120937
+    y: 0.08562790337024585
+    group: grp-m4gq5id
+  - name: G9
+    type: gnd
+    x: 0.47176757178120937
+    y: 0.023782882953265055
+    group: grp-m4gq5id
+  - name: GND
+    type: gnd
+    shape: round
+    x: 0.8947658355686482
+    y: 0.3620081817349676
+  - name: 5V
+    type: pwr
+    shape: round
+    x: 0.8947658355686482
+    y: 0.28028806759650954
+  - name: GP26
+    type: io
+    gpio: 26
+    capabilities:
+    - digital
+    - adc
+    buses:
+      adc: 0
+    rotation: 0
+    x: 0.8582754965276573
+    y: 0.7689979436440734
+    group: sensor-1
+  - name: V1
+    type: pwr
+    rotation: 0
+    x: 0.8979955646192026
+    y: 0.7672499574546955
+    group: sensor-1
+  - name: G1
+    type: gnd
+    rotation: 0
+    x: 0.9374373123982478
+    y: 0.7672499574546955
+    group: sensor-1
+  - name: GP27
+    type: io
+    gpio: 27
+    capabilities:
+    - digital
+    - adc
+    buses:
+      adc: 1
+    rotation: 0
+    x: 0.8583737328014182
+    y: 0.7069666501194981
+    group: sensor-2
+  - name: V2
+    type: pwr
+    rotation: 0
+    x: 0.897981700523955
+    y: 0.7068006651390794
+    group: sensor-2
+  - name: G2
+    type: gnd
+    rotation: 0
+    x: 0.9378138689845087
+    y: 0.7063884106844818
+    group: sensor-2
+  - name: GP28
+    type: io
+    gpio: 28
+    capabilities:
+    - digital
+    - adc
+    buses:
+      adc: 2
+    rotation: 0
+    x: 0.8584798459785951
+    y: 0.6453746828651016
+    group: sensor-3
+  - name: V3
+    type: pwr
+    rotation: 0
+    x: 0.8981999140701403
+    y: 0.6453746828651016
+    group: sensor-3
+  - name: G3
+    type: gnd
+    rotation: 0
+    x: 0.9379199821616856
+    y: 0.6453746828651016
+    group: sensor-3
+  - name: GP29
+    type: io
+    gpio: 29
+    capabilities:
+    - adc
+    buses:
+      adc: 6
+    rotation: 0
+    x: 0.8594355550695281
+    y: 0.5842154079387196
+    group: sensor-4
+  - name: V4
+    type: pwr
+    rotation: 0
+    x: 0.8991556231610733
+    y: 0.5842154079387196
+    group: sensor-4
+  - name: G4
+    type: gnd
+    rotation: 0
+    x: 0.9388756912526186
+    y: 0.5842154079387196
+    group: sensor-4
+  - name: GP27
+    type: io
+    gpio: 27
+    capabilities:
+    - adc
+    buses:
+      adc: 1
+    rotation: 0
+    x: 0.8600479550348125
+    y: 0.4617533158034195
+    group: sensor-5
+  - name: V5
+    type: pwr
+    rotation: 0
+    x: 0.8997680231263577
+    y: 0.4617533158034195
+    group: sensor-5
+  - name: G5
+    type: gnd
+    rotation: 0
+    x: 0.9396324586664829
+    y: 0.4617533158034195
+    group: sensor-5
+  - name: GP26
+    type: io
+    gpio: 26
+    capabilities:
+    - adc
+    buses:
+      adc: 0
+    rotation: 0
+    x: 0.8577872841595492
+    y: 0.5229125604018314
+    group: sensor-6
+  - name: V6
+    type: pwr
+    rotation: 0
+    x: 0.8975073522510945
+    y: 0.5229125604018314
+    group: sensor-6
+  - name: G6
+    type: gnd
+    rotation: 0
+    x: 0.9372274203426397
+    y: 0.5229125604018314
+    group: sensor-6
+- edge: right
+  pins:
+  - name: S10
+    type: io
+    number: 10
+    gpio: 9
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.5094907193149059
+    y: 0.14747292378722665
+    group: grp-vcspefm
+  - name: S11
+    type: io
+    number: 11
+    gpio: 10
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.5480023007228598
+    y: 0.14747292378722665
+    group: grp-6h8zflg
+  - name: S12
+    type: io
+    number: 12
+    gpio: 11
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.586119665193685
+    y: 0.14747292378722665
+    group: grp-gyp6zey
+  - name: S13
+    type: io
+    number: 13
+    gpio: 12
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.6573770904541015
+    y: 0.14747292378722665
+    group: grp-q6kmqg8
+  - name: S14
+    type: io
+    number: 14
+    gpio: 13
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.6956894969459534
+    y: 0.1476956790377033
+    group: grp-yqf71i4
+  - name: S15
+    type: io
+    number: 15
+    gpio: 14
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.733967107040914
+    y: 0.14767905101452544
+    group: grp-ftk6lrf
+  - name: S16
+    type: io
+    number: 16
+    gpio: 15
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.7722941047498068
+    y: 0.14747292378722665
+    group: grp-tuh1i9p
+  - name: S17
+    type: io
+    number: 17
+    gpio: 16
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: A
+    rotation: 270
+    x: 0.810522327230835
+    y: 0.14747292378722665
+    group: grp-wz4ltnc
+  - name: S18
+    type: io
+    number: 18
+    gpio: 17
+    capabilities:
+    - digital
+    - pwm
+    signals:
+      pwm: B
+    rotation: 270
+    x: 0.8490797424316406
+    y: 0.14747292378722665
+    group: grp-ngrz33p
+  - name: V10
+    type: pwr
+    x: 0.5094907193149059
+    y: 0.08562790337024585
+    group: grp-vcspefm
+  - name: G10
+    type: gnd
+    x: 0.5102791531891633
+    y: 0.023782882953265055
+    group: grp-vcspefm
+  - name: V11
+    type: pwr
+    x: 0.5480023007228598
+    y: 0.08562790337024585
+    group: grp-6h8zflg
+  - name: G11
+    type: gnd
+    x: 0.5480023007228598
+    y: 0.023782882953265055
+    group: grp-6h8zflg
+  - name: V12
+    type: pwr
+    x: 0.586119665193685
+    y: 0.08562790337024585
+    group: grp-gyp6zey
+  - name: G12
+    type: gnd
+    x: 0.586119665193685
+    y: 0.023782882953265055
+    group: grp-gyp6zey
+  - name: V13
+    type: pwr
+    rotation: 90
+    x: 0.6574466832478841
+    y: 0.08562790337024585
+    group: grp-q6kmqg8
+  - name: G13
+    type: gnd
+    rotation: 90
+    x: 0.6574466832478841
+    y: 0.023676486202466755
+    group: grp-q6kmqg8
+  - name: V14
+    type: pwr
+    rotation: 90
+    x: 0.6956894969459534
+    y: 0.08583403059754464
+    group: grp-yqf71i4
+  - name: G14
+    type: gnd
+    rotation: 90
+    x: 0.6956894969459534
+    y: 0.023676486202466755
+    group: grp-yqf71i4
+  - name: V15
+    type: pwr
+    rotation: 90
+    x: 0.733967107040914
+    y: 0.08573096698389525
+    group: grp-ftk6lrf
+  - name: G15
+    type: gnd
+    rotation: 90
+    x: 0.733967107040914
+    y: 0.023782882953265055
+    group: grp-ftk6lrf
+  - name: V16
+    type: pwr
+    rotation: 90
+    x: 0.7721953295219421
+    y: 0.08573096698389525
+    group: grp-tuh1i9p
+  - name: G16
+    type: gnd
+    rotation: 90
+    x: 0.7721953295219421
+    y: 0.02367981933961566
+    group: grp-tuh1i9p
+  - name: V17
+    type: pwr
+    rotation: 90
+    x: 0.810522327230835
+    y: 0.08562790337024585
+    group: grp-wz4ltnc
+  - name: G17
+    type: gnd
+    rotation: 90
+    x: 0.810522327230835
+    y: 0.023782882953265055
+    group: grp-wz4ltnc
+  - name: V18
+    type: pwr
+    rotation: 90
+    x: 0.8490797424316406
+    y: 0.08562790337024585
+    group: grp-ngrz33p
+  - name: G18
+    type: gnd
+    rotation: 90
+    x: 0.8485201322199505
+    y: 0.023782882953265055
+    group: grp-ngrz33p
+- edge: bottom
+  pins:
+  - name: INT
+    type: io
+    gpio: 19
+    capabilities:
+    - digital
+    shape: header
+    rotation: 90
+    x: 0.4337205251057943
+    y: 0.9673287116156684
+  - name: USER
+    type: io
+    number: 20
+    gpio: 23
+    capabilities:
+    - digital
+    shape: header
+    rotation: 180
+    x: 0.057563883463541694
+    y: 0.7813607497442335
+  - name: A0
+    type: io
+    gpio: 26
+    capabilities:
+    - digital
+    - pwm
+    - adc
+    signals:
+      pwm: A
+    buses:
+      adc: 0
+    shape: header
+    rotation: 90
+    x: 0.5097764450038295
+    y: 0.9676767554006643
+  - name: A1
+    type: io
+    gpio: 27
+    capabilities:
+    - digital
+    - pwm
+    - adc
+    signals:
+      pwm: B
+    buses:
+      adc: 1
+    shape: header
+    rotation: 90
+    x: 0.5481055814799453
+    y: 0.9731164308587106
+  - name: A2
+    type: io
+    gpio: 28
+    capabilities:
+    - digital
+    - pwm
+    - adc
+    signals:
+      pwm: A
+    buses:
+      adc: 2
+    shape: header
+    rotation: 90
+    x: 0.586119665193685
+    y: 0.966355692100192
+mountingHoles:
+- x: 0.06566599527994792
+  y: 0.06234221951923672
+  diameter: 1
+- x: 0.9134111531575521
+  y: 0.061916632516043506
+  diameter: 1
+- x: 0.9134111531575521
+  y: 0.9424985501728361
+  diameter: 1
+- x: 0.06566599527994792
+  y: 0.9424985501728361
+  diameter: 1
+groups:
+- id: sensor-4
+  name: Sensor 4
+  housing:
+    kind: dupont
+    x: 0.899156
+    y: 0.584215
+    rotation: 90
+- id: sensor-5
+  name: Sensor 5
+  housing:
+    kind: dupont
+    x: 0.899816
+    y: 0.461753
+    rotation: 90
+- id: sensor-6
+  name: Sensor 6
+  housing:
+    kind: dupont
+    x: 0.897507
+    y: 0.522913
+    rotation: 90
+- id: grp-ethxa0b
+  name: S7
+  housing:
+    kind: dupont
+    x: 0.395416
+    y: 0.085796
+    rotation: 90
+- id: grp-9p2t4l2
+  name: S8
+  housing:
+    kind: dupont
+    x: 0.43365
+    y: 0.085628
+    rotation: 90
+- id: grp-m4gq5id
+  name: S9
+  housing:
+    kind: dupont
+    x: 0.471768
+    y: 0.085628
+    rotation: 90
+- id: grp-vcspefm
+  name: S10
+  housing:
+    kind: dupont
+    x: 0.509754
+    y: 0.085628
+    rotation: 90
+- id: grp-6h8zflg
+  name: S11
+  housing:
+    kind: dupont
+    x: 0.548002
+    y: 0.085628
+    rotation: 90
+- id: grp-gyp6zey
+  name: S12
+  housing:
+    kind: dupont
+    x: 0.58612
+    y: 0.085628
+    rotation: 90
+- id: grp-ngrz33p
+  name: S18
+  housing:
+    kind: dupont
+    x: 0.848893
+    y: 0.085628
+    rotation: 90
+- id: grp-wz4ltnc
+  name: S17
+  housing:
+    kind: dupont
+    x: 0.810522
+    y: 0.085628
+    rotation: 90
+- id: grp-tuh1i9p
+  name: S16
+  housing:
+    kind: dupont
+    x: 0.772228
+    y: 0.085628
+    rotation: 90
+- id: grp-ftk6lrf
+  name: S15
+  housing:
+    kind: dupont
+    x: 0.733967
+    y: 0.085731
+    rotation: 90
+- id: grp-yqf71i4
+  name: S14
+  housing:
+    kind: dupont
+    x: 0.695689
+    y: 0.085735
+    rotation: 90
+- id: grp-q6kmqg8
+  name: S13
+  housing:
+    kind: dupont
+    x: 0.657423
+    y: 0.085592
+    rotation: 90
+- id: grp-wa5n0k2
+  name: s1
+  parent: grp-dezaf9e
+  housing:
+    kind: dupont
+    x: 0.135113
+    y: 0.085975
+    rotation: 90
+- id: grp-pynihf8
+  name: S2
+  parent: grp-dezaf9e
+  housing:
+    kind: dupont
+    x: 0.173962
+    y: 0.086003
+    rotation: 90
+- id: grp-x8zl6s2
+  name: S3
+  parent: grp-dezaf9e
+  housing:
+    kind: dupont
+    x: 0.214278
+    y: 0.086681
+    rotation: 90
+- id: grp-idk0mpn
+  name: S4
+  parent: grp-dezaf9e
+  housing:
+    kind: dupont
+    x: 0.248778
+    y: 0.085628
+    rotation: 90
+- id: grp-7q4b7cy
+  name: S5
+  parent: grp-dezaf9e
+  housing:
+    kind: dupont
+    x: 0.286038
+    y: 0.085628
+    rotation: 90
+- id: grp-g1t15fs
+  name: S6
+  parent: grp-dezaf9e
+  housing:
+    kind: dupont
+    x: 0.325703
+    y: 0.085684
+    rotation: 90
+- id: sensor-1
+  name: Sensor 1
+  housing:
+    kind: dupont
+    x: 0.897903
+    y: 0.767833
+    rotation: 90
+- id: grp-dezaf9e
+  name: Servo Block 1
+- id: sensor-2
+  name: Sensor 2
+  housing:
+    kind: dupont
+    x: 0.898056
+    y: 0.706719
+    rotation: 90
+- id: sensor-3
+  name: Sensor 3
+  housing:
+    kind: dupont
+    x: 0.8982
+    y: 0.645375
+    rotation: 90
+onboardLeds:
+- kind: neopixel
+  x: 0.7472065635101834
+  y: 0.7575462557328969
+  gpio: 18
+connectors:
+- kind: qwiic
+  label: QW/ST
+  x: 0.16262144037993023
+  y: 0.9435839538350882
+  labelOffset:
+    x: -0.06288587977653823
+    y: 0.10732821328078623
+  pins:
+  - name: GND
+    type: gnd
+  - name: 3V3
+    type: pwr
+  - name: SDA
+    type: io
+    gpio: 20
+    capabilities:
+    - i2c
+    signals:
+      i2c: SDA
+    buses:
+      i2c: 0
+  - name: SCL
+    type: io
+    gpio: 21
+    capabilities:
+    - i2c
+    signals:
+      i2c: SCL
+    buses:
+      i2c: 0
+image: image.png
+imageLayer:
+  x: 0.00555134894892384
+  y: -0.002499220962038945
+  w: 0.9510153198242184
+  h: 1.0098463564435756
+  opacity: 1
+help: help.md
+electrical:
+  model: regulator
+  maxCurrentA: 0.3
+  inputRail: 5V
+  outputRail: 3v3
+  outputV: 3.3
+  dropoutV: 0.3
+library:
+  module: servo
+  docs: https://github.com/pimoroni/pimoroni-pico/tree/main/micropython/examples/servo2040
+layerVisibility:
+  pcb: false
+  image: true
+  holes: true
+  pins: true
+  components: true
+rails:
+- name: Servo V+
+  pins:
+  - V1
+  - V1
+  - V2
+  - V2
+  - V3
+  - V3
+  - V4
+  - V4
+  - V5
+  - V5
+  - V6
+  - V6
+  - V7
+  - V8
+  - V9
+  - V10
+  - V11
+  - V12
+  - V13
+  - V14
+  - V15
+  - V16
+  - V17
+  - V18
+- name: GND
+  pins:
+  - GND
+  - G1
+  - G1
+  - G2
+  - G2
+  - G3
+  - G3
+  - G4
+  - G4
+  - G5
+  - G5
+  - G6
+  - G6
+  - G7
+  - G8
+  - G9
+  - G10
+  - G11
+  - G12
+  - G13
+  - G14
+  - G15
+  - G16
+  - G17
+  - G18

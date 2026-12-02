@@ -1,0 +1,43 @@
+# Rebuild index.json after parts change on main. A merge made by the merge
+# workflow's token does not fire `push`, so this also runs when that workflow
+# finishes.
+name: Build index
+
+on:
+  push:
+    branches: [main]
+    paths: ['parts/**', 'verified.yml', 'hidden.yml', 'tools/**']
+  workflow_run:
+    workflows: [Merge checked part]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - working-directory: tools
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node tools/build-index.mjs --root .
+      - name: Commit index.json if it changed
+        run: |
+          if git diff --quiet -- index.json; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "Update index.json"
+          git push

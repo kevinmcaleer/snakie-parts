@@ -1,0 +1,6 @@
+# Only the maintainer can change the tiers, the catalogue rules and the workflows.
+/verified.yml @kevinmcaleer
+/hidden.yml @kevinmcaleer
+/tools/ @kevinmcaleer
+/.github/ @kevinmcaleer
+/LICENSE.md @kevinmcaleer

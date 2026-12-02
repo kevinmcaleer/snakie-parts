@@ -1,0 +1,1935 @@
+{
+ "schema": 1,
+ "built": "2026-12-02T15:22:59.636Z",
+ "parts": [
+  {
+   "id": "battery-18650",
+   "name": "18650 Li-ion Cell",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Single 18650 lithium-ion cell, 3.6 V nominal (4.2 V full). Shown as the Molicel INR18650-P30B (3000 mAh, 30 A) from the Open Duck Mini BOM. Two in series make a 2S 7.4 V pack.",
+   "manufacturer": "Molicel",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "18650",
+    "li-ion",
+    "power",
+    "source"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "battery-holder-18650-2s",
+   "name": "2× 18650 Battery Holder (2S)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Holder for two 18650 cells wired in series, giving 7.4 V nominal (8.4 V full) on red (+) and black (-) leads.",
+   "manufacturer": "Generic",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "holder",
+    "18650",
+    "2s",
+    "power"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "bms-2s",
+   "name": "2S Li-ion BMS (8 A)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Protection board for a 2-cell (7.4 V) lithium pack: over-charge, over-discharge, over-current and short-circuit cut-off. Cells go on B-/BM/B+, the load and charger on P+/P-.",
+   "manufacturer": "JZK",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "bms",
+    "protection",
+    "2s",
+    "power"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "robot-car-chassis-2wd",
+   "name": "2WD Robot Car Chassis",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "The classic clear-acrylic \"smart car\" kit — 210 × 150 mm plate, two TT gear motors on T-brackets, Ø65 mm wheels, a ball caster and a 4×AA battery box — modelled in 3-D for the Robot View, with the motors and the pack brought out as pins.",
+   "manufacturer": "Generic",
+   "family": "Chassis",
+   "tags": [
+    "chassis",
+    "2wd",
+    "robot car",
+    "smart car",
+    "tt motor",
+    "kit",
+    "acrylic"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "battery-aa-4",
+   "name": "4×AA Battery Pack",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Four AA cells in series (~6 V) — a common untethered supply for motors and servos.",
+   "manufacturer": "Generic",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "aa",
+    "power",
+    "source"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "9v-battery",
+   "name": "9V Battery",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "battery-9v.stl",
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "A 9 V PP3 block, photographed and modelled in 3-D — high internal resistance, so regulator supplies only, never motors.",
+   "manufacturer": "Duracell",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "pp3",
+    "power"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "battery-9v",
+   "name": "9V Battery (PP3)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "A single 9 V PP3 cell — the classic snap-terminal block, for a regulator or a motor supply.",
+   "manufacturer": "Generic",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "power",
+    "9v",
+    "pp3",
+    "6lr61"
+   ]
+  },
+  {
+   "id": "adafruit-feather-esp32-v2",
+   "name": "Adafruit ESP32 Feather V2",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "ESP32 Feather V2 (ESP32-PICO-MINI-02, 8MB Flash + 2MB PSRAM) with USB-C, LiPo charging, STEMMA QT + NeoPixel.",
+   "manufacturer": "Adafruit",
+   "family": "Microcontroller",
+   "tags": [
+    "esp32",
+    "feather",
+    "adafruit",
+    "wifi",
+    "bluetooth",
+    "lipo",
+    "stemma-qt"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "adafruit-feather-esp32s3",
+   "name": "Adafruit Feather ESP32-S3",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "ESP32-S3 Feather (8MB Flash) with USB-C, LiPo charging, STEMMA QT + NeoPixel.",
+   "manufacturer": "Adafruit",
+   "family": "Microcontroller",
+   "tags": [
+    "esp32s3",
+    "feather",
+    "adafruit",
+    "wifi",
+    "lipo",
+    "stemma-qt"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "adafruit-feather-nrf52840",
+   "name": "Adafruit Feather nRF52840 Express",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "nRF52840 Feather — BLE + USB, LiPo charging, NeoPixel. Portrait, USB at top.",
+   "manufacturer": "Adafruit",
+   "family": "Microcontroller",
+   "tags": [
+    "nrf52840",
+    "feather",
+    "adafruit",
+    "bluetooth",
+    "lipo"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "adafruit-feather-rp2040",
+   "name": "Adafruit Feather RP2040",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2040 Feather with USB-C, LiPo charging, STEMMA QT (I2C) + NeoPixel.",
+   "manufacturer": "Adafruit",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "feather",
+    "adafruit",
+    "lipo",
+    "stemma-qt"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "adafruit-itsybitsy-rp2040",
+   "name": "Adafruit ItsyBitsy RP2040",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Small RP2040 board (ItsyBitsy form factor) with micro-USB + NeoPixel.",
+   "manufacturer": "Adafruit",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "itsybitsy",
+    "adafruit"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "adafruit-qt-py-rp2040",
+   "name": "Adafruit QT Py RP2040",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 9
+   },
+   "files": [
+    "image.png",
+    "parts.yml",
+    "rear.png"
+   ],
+   "manufacturer": "Adafruit",
+   "family": "Microcontroller",
+   "image": "image.png"
+  },
+  {
+   "id": "arduino-nano-esp32",
+   "name": "Arduino Nano ESP32",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "image.jpg",
+    "parts.yml",
+    "rear.webp"
+   ],
+   "description": "Arduino Nano ESP32 Microcontroller",
+   "manufacturer": "Arduino",
+   "family": "Microcontroller",
+   "image": "image.jpg"
+  },
+  {
+   "id": "bench-psu",
+   "name": "Bench Power Supply",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "An adjustable bench supply — set the output voltage and a current limit. Wire V+ / GND to your circuit.",
+   "manufacturer": "Snakie",
+   "family": "Power",
+   "tags": [
+    "power",
+    "psu",
+    "supply",
+    "bench",
+    "source"
+   ]
+  },
+  {
+   "id": "bme280",
+   "name": "BME280 Breakout",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "blocks.yml",
+    "bme280.py",
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "Bosch BME280 temperature / pressure / humidity sensor on an I²C breakout.",
+   "manufacturer": "Pimoroni",
+   "family": "Sensor",
+   "tags": [
+    "sensor",
+    "i2c",
+    "environmental",
+    "temperature",
+    "pressure",
+    "humidity"
+   ]
+  },
+  {
+   "id": "bno055",
+   "name": "BNO055 9-DOF Absolute Orientation",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Bosch BNO055 IMU breakout: accelerometer, gyro and magnetometer with on-chip sensor fusion, so it reports orientation (Euler angles / quaternions) directly. I²C. The Open Duck Mini's balance sensor.",
+   "manufacturer": "Adafruit",
+   "family": "Sensor",
+   "tags": [
+    "sensor",
+    "imu",
+    "i2c",
+    "orientation",
+    "accelerometer",
+    "gyroscope",
+    "magnetometer"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "breadboard-400",
+   "name": "Breadboard (400 point)",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Half-size solderless breadboard — 30 rows of 5-way tie points (a–e, f–j) plus two power rails, wired internally like the real thing.",
+   "manufacturer": "Generic",
+   "family": "Prototyping",
+   "tags": [
+    "breadboard",
+    "prototyping",
+    "solderless",
+    "half-size"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "battery-coin-cr2032",
+   "name": "CR2032 Coin Cell",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "3 V lithium coin cell — tiny, low-current; good for RTC/keep-alive, not for motors.",
+   "manufacturer": "Generic",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "coin",
+    "cr2032",
+    "power",
+    "source"
+   ]
+  },
+  {
+   "id": "cytron-maker-pi-rp2040",
+   "name": "Cytron Maker Pi RP2040",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "maker-pi-rp2040-pcba.stl",
+    "parts.yml"
+   ],
+   "description": "RP2040 robot controller: 2 DC motor channels, 4 servo ports, 7 Grove ports, 2 NeoPixels, a piezo buzzer and two programmable buttons. Runs from USB, a single-cell LiPo, or 3.6-6 V on VIN.",
+   "manufacturer": "Cytron Technologies",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "robotics",
+    "grove",
+    "motor-driver"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "power-switch",
+   "name": "DPDT Slide Switch (power)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Small 6-pin double-pole double-throw slide switch, used as the Open Duck Mini's main power switch. Each pole has a middle common pin that connects to one end pin or the other.",
+   "manufacturer": "Generic",
+   "family": "Input",
+   "tags": [
+    "switch",
+    "slide",
+    "dpdt",
+    "power",
+    "input"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "dupont-1",
+   "name": "Dupont 1-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Female housing on the end of a jumper wire, 2.54 mm (0.1\") pitch, for header pins.",
+   "manufacturer": "Generic",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "dupont"
+   ]
+  },
+  {
+   "id": "dupont-3",
+   "name": "Dupont 3-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Female housing on the end of a jumper wire, 2.54 mm (0.1\") pitch, for header pins.",
+   "manufacturer": "Generic",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "dupont"
+   ]
+  },
+  {
+   "id": "esp32-devkit",
+   "name": "ESP32 DevKit",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "parts.yml"
+   ],
+   "description": "ESP32-WROOM-32 development board with 2.4GHz Wi-Fi + Bluetooth.",
+   "manufacturer": "Espressif",
+   "family": "Microcontroller",
+   "tags": [
+    "esp32",
+    "wifi",
+    "bluetooth"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "esp32-12f",
+   "name": "ESP32-12F",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "parts.yml"
+   ],
+   "description": "esp32",
+   "manufacturer": "Espressif",
+   "family": "Microcontroller",
+   "tags": [
+    "esp32"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "sts3215-bus-servo",
+   "name": "Feetech STS3215 Bus Servo",
+   "tier": "verified",
+   "score": {
+    "done": 8,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Serial bus servo with a 360° magnetic encoder, position/speed/load feedback and ID-addressed half-duplex TTL control. Two daisy-chain ports. The Open Duck Mini uses 14 of the 7.4 V version.",
+   "manufacturer": "Feetech",
+   "family": "Motor",
+   "tags": [
+    "servo",
+    "bus",
+    "sts3215",
+    "motor",
+    "serial"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "grove-6axis-lsm6ds3",
+   "name": "Grove 6-Axis Accel & Gyro",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "LSM6DS3 3-axis accelerometer + 3-axis gyroscope on a Grove I²C module.",
+   "manufacturer": "Seeed Studio",
+   "family": "Sensor",
+   "tags": [
+    "grove",
+    "seeed",
+    "imu",
+    "accelerometer",
+    "gyroscope",
+    "i2c",
+    "lsm6ds3"
+   ]
+  },
+  {
+   "id": "grove-button",
+   "name": "Grove Button",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "Momentary push-button on a Grove digital module — reads HIGH while pressed.",
+   "manufacturer": "Seeed Studio",
+   "family": "Input",
+   "tags": [
+    "grove",
+    "seeed",
+    "button",
+    "switch",
+    "digital"
+   ]
+  },
+  {
+   "id": "grove-buzzer",
+   "name": "Grove Buzzer",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "Piezo buzzer on a Grove digital module — drive it with PWM for tones.",
+   "manufacturer": "Seeed Studio",
+   "family": "Output",
+   "tags": [
+    "grove",
+    "seeed",
+    "buzzer",
+    "piezo",
+    "sound",
+    "pwm"
+   ]
+  },
+  {
+   "id": "grove-i2c-motor-tb6612",
+   "name": "Grove I²C Motor Driver (TB6612FNG)",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "Dual DC / single stepper motor driver on a Grove I²C module, command-driven via an onboard MCU.",
+   "manufacturer": "Seeed Studio",
+   "family": "Motor",
+   "tags": [
+    "grove",
+    "seeed",
+    "motor",
+    "driver",
+    "i2c",
+    "tb6612"
+   ]
+  },
+  {
+   "id": "grove-led-bar",
+   "name": "Grove LED Bar",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "10-segment LED bargraph driven by an MY9221 over a 2-wire clock/data interface.",
+   "manufacturer": "Seeed Studio",
+   "family": "Output",
+   "tags": [
+    "grove",
+    "seeed",
+    "led",
+    "bargraph",
+    "my9221",
+    "digital"
+   ]
+  },
+  {
+   "id": "grove-red-led",
+   "name": "Grove Red LED",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml",
+    "rear.png"
+   ],
+   "description": "5 mm red LED in a swappable holder on a Grove digital module, with an on-board trimmer for brightness.",
+   "manufacturer": "Seeed Studio",
+   "family": "Output",
+   "tags": [
+    "grove",
+    "seeed",
+    "led",
+    "indicator",
+    "digital",
+    "pwm"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "grove-ultrasonic-ranger",
+   "name": "Grove Ultrasonic Ranger",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "Ultrasonic distance sensor on a Grove digital module — trigger and echo share ONE pin.",
+   "manufacturer": "Seeed Studio",
+   "family": "Sensor",
+   "tags": [
+    "grove",
+    "seeed",
+    "ultrasonic",
+    "distance",
+    "range",
+    "digital"
+   ]
+  },
+  {
+   "id": "hc-sr04",
+   "name": "HC SR04",
+   "tier": "verified",
+   "score": {
+    "done": 8,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Ultrasonic Range finder",
+   "manufacturer": "Generic",
+   "family": "Sensor",
+   "tags": [
+    "ultrasonic"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "buck-5v",
+   "name": "HENGE 8A UBEC (5 V)",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "Switching UBEC on flying leads, the 5 V regulator in the Open Duck Mini BOM. 7-25.5 V in (2-6S LiPo), 5 V or 6 V out by jumper, 8 A continuous (12 A peak). Powers the Raspberry Pi from the 2S battery. Red leads are +, black are -.",
+   "manufacturer": "HENGE",
+   "family": "Power",
+   "tags": [
+    "regulator",
+    "buck",
+    "ubec",
+    "5v",
+    "power",
+    "dc-dc"
+   ]
+  },
+  {
+   "id": "icm20948",
+   "name": "ICM20948 Breakout",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "icm20948.py",
+    "parts.yml"
+   ],
+   "description": "9-DoF IMU — 3-axis accel + gyro + magnetometer, I²C.",
+   "manufacturer": "Pimoroni",
+   "family": "Sensor",
+   "tags": [
+    "sensor",
+    "i2c",
+    "imu",
+    "accelerometer",
+    "gyroscope",
+    "magnetometer"
+   ]
+  },
+  {
+   "id": "jst-ph-2",
+   "name": "JST PH 2-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Crimp housing (PHR) on the end of a lead, 2 mm pitch: small LiPo cells and sensors.",
+   "manufacturer": "JST",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "jst-ph"
+   ]
+  },
+  {
+   "id": "jst-sh-4",
+   "name": "JST SH 4-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Crimp housing (SHR) on the end of a lead, 1 mm pitch: the Qwiic / STEMMA QT I²C cable.",
+   "manufacturer": "JST",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "jst-sh"
+   ]
+  },
+  {
+   "id": "jst-xh-2",
+   "name": "JST XH 2-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Crimp housing (XHP) on the end of a lead, 2.5 mm pitch: LiPo balance leads and many hobby boards.",
+   "manufacturer": "JST",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "jst-xh"
+   ]
+  },
+  {
+   "id": "jst-xh-3",
+   "name": "JST XH 3-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Crimp housing (XHP) on the end of a lead, 2.5 mm pitch: LiPo balance leads and many hobby boards.",
+   "manufacturer": "JST",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "jst-xh"
+   ]
+  },
+  {
+   "id": "jst-xh-4",
+   "name": "JST XH 4-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Crimp housing (XHP) on the end of a lead, 2.5 mm pitch: LiPo balance leads and many hobby boards.",
+   "manufacturer": "JST",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "jst-xh"
+   ]
+  },
+  {
+   "id": "battery-lipo-1s",
+   "name": "LiPo 1S (3.7 V)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Single-cell lithium-polymer battery (~3.7 V nominal) with a JST connector — light, rechargeable.",
+   "manufacturer": "Generic",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "lipo",
+    "power",
+    "source"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "battery-lipo-2s",
+   "name": "LiPo 2S (7.4 V)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Two-cell lithium-polymer battery (~7.4 V nominal) — more headroom for motors and servos.",
+   "manufacturer": "Generic",
+   "family": "Power",
+   "tags": [
+    "battery",
+    "lipo",
+    "power",
+    "source"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "modulino-buttons",
+   "name": "Modulino Buttons",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "modulino.stl",
+    "parts.yml",
+    "rear.png"
+   ],
+   "description": "Three buttons and three LEDs on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Input",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "button",
+    "led"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "modulino-buzzer",
+   "name": "Modulino Buzzer",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Piezo buzzer driven over I²C — tones by frequency and duration.",
+   "manufacturer": "Arduino",
+   "family": "Output",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "audio",
+    "buzzer",
+    "piezo",
+    "sound"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-distance",
+   "name": "Modulino Distance",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "VL53L4CD time-of-flight distance sensor on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Sensor",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "distance",
+    "tof",
+    "vl53l4cd",
+    "sensor"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-joystick",
+   "name": "Modulino Joystick",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Two-axis analogue thumbstick with a push-to-click button, on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Input",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "joystick",
+    "thumbstick",
+    "input"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "modulino-knob",
+   "name": "Modulino Knob",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Rotary encoder with a push switch — endless rotation counted in steps — on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Input",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "encoder",
+    "rotary-encoder",
+    "knob",
+    "input"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-latch-relay",
+   "name": "Modulino Latch Relay",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Bistable latching relay that holds its state with no coil current — DC loads only, 30 V max — on an I²C Modulino.",
+   "manufacturer": "Arduino",
+   "family": "Output",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "relay",
+    "latching",
+    "bistable",
+    "output"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-led-matrix",
+   "name": "Modulino LED Matrix",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "8x12 charlieplexed LED matrix, 96 blue LEDs, I2C",
+   "manufacturer": "Arduino",
+   "family": "Output",
+   "tags": [
+    "led",
+    "modulino",
+    "arduino",
+    "matrix"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-light",
+   "name": "Modulino Light",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "modulino.stl",
+    "parts.yml",
+    "rear.png"
+   ],
+   "description": "LTR-381RGB-01 ambient light, colour and IR sensor on an I²C Modulino.",
+   "manufacturer": "Arduino",
+   "family": "Sensor",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "light",
+    "colour",
+    "ambient",
+    "ltr-381rgb",
+    "sensor"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "modulino-motors",
+   "name": "Modulino Motors",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Dual H-bridge motor driver on an I²C Modulino — two DC motors, or one stepper.",
+   "manufacturer": "Arduino",
+   "family": "Motor",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "motor",
+    "h-bridge",
+    "stepper",
+    "max22211"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-movement",
+   "name": "Modulino Movement",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "LSM6DSOX 6-axis IMU — accelerometer + gyroscope — on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Sensor",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "imu",
+    "accelerometer",
+    "gyroscope",
+    "lsm6dsox",
+    "sensor"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-pixels",
+   "name": "Modulino Pixels",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Eight addressable RGB LEDs in a row, per-LED colour and brightness, on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Output",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "addressable-led",
+    "rgb",
+    "led",
+    "output"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-thermo",
+   "name": "Modulino Thermo",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "HS3003 temperature and relative-humidity sensor on an I²C Modulino, daisy-chainable over QWIIC.",
+   "manufacturer": "Arduino",
+   "family": "Sensor",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "temperature",
+    "humidity",
+    "env",
+    "hs3003",
+    "sensor"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "modulino-vibro",
+   "name": "Modulino Vibro",
+   "tier": "verified",
+   "score": {
+    "done": 9,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "modulino.stl",
+    "parts.yml",
+    "rear.jpg"
+   ],
+   "description": "Vibration motor for haptic feedback, driven over I²C by duration and power level, on a daisy-chainable Modulino.",
+   "manufacturer": "Arduino",
+   "family": "Output",
+   "tags": [
+    "modulino",
+    "arduino",
+    "i2c",
+    "qwiic",
+    "haptic",
+    "vibration",
+    "motor",
+    "output"
+   ],
+   "image": "image.jpg"
+  },
+  {
+   "id": "molex-5264-3",
+   "name": "Molex Mini-SPOX 5264 3-way plug",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Crimp housing on the end of a lead, 2.5 mm pitch. The lead on Feetech STS3215 bus servos (D V G).",
+   "manufacturer": "Molex",
+   "family": "Connector",
+   "tags": [
+    "connector",
+    "plug",
+    "molex-5264"
+   ]
+  },
+  {
+   "id": "mx1508",
+   "name": "MX1508",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.jpg",
+    "model.stl",
+    "parts.yml"
+   ],
+   "family": "Breakout",
+   "image": "image.jpg"
+  },
+  {
+   "id": "n20-motor",
+   "name": "N20 Motor",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "manufacturer": "Generic",
+   "family": "Motor",
+   "image": "image.png"
+  },
+  {
+   "id": "pca9685",
+   "name": "PCA9685",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Servo and LED Driver board",
+   "manufacturer": "Generic",
+   "family": "Breakout",
+   "tags": [
+    "i2c",
+    "led",
+    "servo"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "pico-carrier-base",
+   "name": "Pico Carrier Base",
+   "tier": "verified",
+   "score": {
+    "done": 3,
+    "total": 9
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "A generic carrier a Raspberry Pi Pico plugs into — its 40-pin socket is broken out as a footprint you can wire to.",
+   "family": "Microcontroller"
+  },
+  {
+   "id": "motor2040",
+   "name": "Pimoroni Motor 2040",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "description": "RP2040 quad DC-motor controller with encoder inputs, current sensing and a Qw/ST connector",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "motor",
+    "encoder",
+    "robotics",
+    "pimoroni"
+   ]
+  },
+  {
+   "id": "pimoroni-pico-lipo-2",
+   "name": "Pimoroni Pico LiPo 2",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2350B board in the Pico form factor with LiPo charging, Qw/ST and SP/CE.",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2350",
+    "pico",
+    "lipo"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "pimoroni-pico-lipo-2-xl-w",
+   "name": "Pimoroni Pico LiPo 2 XL W",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2350B board with RM2 2.4GHz wireless, 40 GPIO, LiPo charging and Qw/ST.",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2350",
+    "wifi",
+    "pico",
+    "lipo"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "servo2040",
+   "name": "Pimoroni Servo 2040",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2040 18-channel servo controller with current sensing, 6 sensor inputs and a Qw/ST connector",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "servo",
+    "motor",
+    "robotics",
+    "pimoroni"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "tiny2350",
+   "name": "Pimoroni Tiny 2350",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2350A in a tiny castellated board with an RGB LED + USB-C",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "image": "image.png"
+  },
+  {
+   "id": "potentiometer",
+   "name": "Potentiometer",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "parts.yml"
+   ],
+   "manufacturer": "Generic",
+   "family": "Input",
+   "tags": [
+    "potentiometer",
+    "analog",
+    "adc"
+   ]
+  },
+  {
+   "id": "pico",
+   "name": "Raspberry Pi Pico",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2040 microcontroller board (40-pin, same header layout as the Pico W / 2 W).",
+   "manufacturer": "Raspberry Pi",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "pico"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "pico2w",
+   "name": "Raspberry Pi Pico 2 W",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "RP2350 microcontroller board with CYW43439 2.4GHz wireless (Wi-Fi / BLE).",
+   "manufacturer": "Raspberry Pi",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2350",
+    "wifi",
+    "pico"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "pico-w",
+   "name": "Raspberry Pi Pico W",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2040 microcontroller board with CYW43439 2.4GHz wireless (Wi-Fi / BLE).",
+   "manufacturer": "Raspberry Pi",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "wifi",
+    "pico"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "raspberry-pi-zero-2w",
+   "name": "Raspberry Pi Zero 2 W",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 9
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Tiny Linux computer: quad-core 64-bit Arm Cortex-A53 (RP3A0), 512 MB RAM, Wi-Fi + Bluetooth, 40-pin GPIO header. The Open Duck Mini's brain.",
+   "manufacturer": "Raspberry Pi",
+   "family": "Computer",
+   "tags": [
+    "computer",
+    "raspberry-pi",
+    "linux",
+    "wifi",
+    "bluetooth",
+    "sbc"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "rcwl-1601",
+   "name": "RCWL-1601 Ultrasonic",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Ultrasonic distance sensor, 2-400 cm. Pin- and software-compatible with the HC-SR04 but specified down to 3 V, so it works on a Pico, micro:bit or any 3V3 board without a level shifter.",
+   "manufacturer": "RCWL",
+   "family": "Sensor",
+   "tags": [
+    "ultrasonic",
+    "distance",
+    "hc-sr04-compatible"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "seeed-xiao-rp2040",
+   "name": "Seeed Studio XIAO RP2040",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2040 dual Cortex-M0+ @133MHz — XIAO form factor",
+   "manufacturer": "Seeed Studio",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "xiao",
+    "seeed",
+    "microcontroller"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "seeed-xiao-rp2350",
+   "name": "Seeed Studio XIAO RP2350",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2350 dual Cortex-M33 @150MHz — XIAO form factor",
+   "manufacturer": "Seeed Studio",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2350",
+    "xiao",
+    "seeed",
+    "microcontroller"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "seeed-xiao-expansion-base",
+   "name": "Seeed XIAO Expansion Base",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Carrier board for the XIAO family — OLED, RTC, buzzer, SD slot and four Grove ports. A XIAO plugs into the socket on top.",
+   "manufacturer": "Seeed Studio",
+   "family": "Carrier",
+   "tags": [
+    "xiao",
+    "seeed",
+    "carrier",
+    "expansion",
+    "grove",
+    "oled"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "sg90",
+   "name": "SG90 Micro Servo",
+   "tier": "verified",
+   "score": {
+    "done": 8,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml",
+    "servo.py"
+   ],
+   "description": "9g hobby micro servo, ~180° range, 50 Hz PWM control.",
+   "manufacturer": "TowerPro",
+   "family": "Motor",
+   "tags": [
+    "servo",
+    "pwm",
+    "motor"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "ss-10-microswitch",
+   "name": "SS-10 Micro Switch",
+   "tier": "verified",
+   "score": {
+    "done": 4,
+    "total": 8
+   },
+   "files": [
+    "parts.yml"
+   ],
+   "description": "Subminiature snap-action micro switch with a pin plunger. The Open Duck Mini puts one in each foot (4 total) to sense ground contact. COM connects to NC at rest and to NO when pressed. Lugs left to right, plunger end first, are C (COM), NO and NC, as moulded on the body.",
+   "manufacturer": "Omron",
+   "family": "Input",
+   "tags": [
+    "switch",
+    "microswitch",
+    "limit",
+    "contact",
+    "input"
+   ]
+  },
+  {
+   "id": "usb-c-charger-2s",
+   "name": "USB-C 2S Li-ion Charger (8.4 V)",
+   "tier": "verified",
+   "score": {
+    "done": 5,
+    "total": 8
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Boost charger module (MRB045): 5 V USB-C or VIN in, charges a 2-cell lithium pack to 8.4 V at up to 2 A. Red CR LED while charging, OK LED when full. Wire BAT/GND to the pack side of the BMS (P+/P-).",
+   "manufacturer": "Adeept",
+   "family": "Power",
+   "tags": [
+    "charger",
+    "usb-c",
+    "2s",
+    "li-ion",
+    "power"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "waveshare-bus-servo-adapter",
+   "name": "Waveshare Bus Servo Adapter (A)",
+   "tier": "verified",
+   "score": {
+    "done": 7,
+    "total": 9
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "Drives Feetech/Waveshare serial bus servos (STS/SCS) from a USB-C port or a 3.3/5 V UART. Jumpers pick A (UART) or B (USB). Two servo ports, servo power from the DC jack or DC+/DC- terminal.",
+   "manufacturer": "Waveshare",
+   "family": "Motor",
+   "tags": [
+    "servo",
+    "bus",
+    "driver",
+    "usb",
+    "uart",
+    "sts3215"
+   ],
+   "image": "image.png"
+  },
+  {
+   "id": "tt-motor",
+   "name": "Yellow TT Motor",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "model.stl",
+    "parts.yml"
+   ],
+   "description": "The classic yellow-gearbox \"TT\" brushed DC gear motor — the standard drive motor bundled with almost every 2WD/4WD robot car chassis kit.",
+   "manufacturer": "Generic",
+   "family": "Motor",
+   "tags": [
+    "tt-motor",
+    "dc-motor",
+    "gearmotor",
+    "robot-car",
+    "chassis",
+    "yellow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+# Open Duck Mini v2 part, built with the build-part-from-image skill.
+id: sts3215-bus-servo
+name: Feetech STS3215 Bus Servo
+description: Serial bus servo with a 360° magnetic encoder, position/speed/load feedback and ID-addressed
+  half-duplex TTL control. Two daisy-chain ports. The Open Duck Mini uses 14 of the 7.4 V version.
+manufacturer: Feetech
+family: Motor
+tags:
+- servo
+- bus
+- sts3215
+- motor
+- serial
+package: THT
+voltage: 6-8.4V (7.4V version)
+partNumber: STS3215
+properties:
+  torque: 19.5 kg·cm @ 7.4 V
+  speed: 0.222 s/60° @ 7.4 V
+  encoder: 12-bit magnetic, 360°
+  interface: half-duplex TTL serial bus, 1 Mbps default
+  connector: 2× 5264-3P (daisy chain)
+  pinout: 'D V G, left to right with the horn up: data, VCC (middle), GND'
+version: 0.1.0
+pcbColor: '#26282b'
+aspect: 0.546
+dimensions:
+  width: 24.7
+  height: 45.2
+shape:
+  kind: rect
+  cornerRadiusMm: 2
+# The two 5264-3P daisy-chain ports, drawn as their housings (2.5 mm pitch, the
+# same pitch as JST XH). Contact order is D, V, G left to right with the horn up,
+# so the flattened pin order (and every wire's #index) is unchanged.
+# Their silk labels sit a little lower, clear of the wire pins.
+headers: []
+connectors:
+- kind: jst
+  variant: xh
+  label: BUS 1
+  labelOffset:
+    x: 0
+    y: 0.035
+  x: 0.296
+  y: 0.518
+  pins:
+  - name: D1
+    type: io
+    label: D
+  - name: V1
+    type: pwr
+    label: V
+  - name: G1
+    type: gnd
+    label: G
+- kind: jst
+  variant: xh
+  label: BUS 2
+  labelOffset:
+    x: 0
+    y: 0.035
+  x: 0.705
+  y: 0.518
+  pins:
+  - name: D2
+    type: io
+    label: D
+  - name: V2
+    type: pwr
+    label: V
+  - name: G2
+    type: gnd
+    label: G
+mountingHoles:
+- x: 0.075
+  y: 0.415
+  diameter: 1
+- x: 0.925
+  y: 0.415
+  diameter: 1
+- x: 0.075
+  y: 0.955
+  diameter: 1
+- x: 0.925
+  y: 0.955
+  diameter: 1
+image: image.png
+mesh: model.stl
+meshUnits: mm
+imageLayer:
+  x: 0
+  y: 0
+  w: 1
+  h: 1
+  opacity: 1
+mass_g: 55
+help: help.md
+library:
+  module: scservo_sdk
+  docs: https://www.waveshare.com/wiki/ST3215_Servo
+electrical:
+  model: consumer
+  operatingV:
+  - 6.0
+  - 8.4
+  currentDrawA: 0.18
+  stallCurrentA: 2.7
+  terminals:
+    positive: V1
+    negative: G1
+layerVisibility:
+  pcb: false
+  image: true
+  holes: true
+  pins: true
+  components: true

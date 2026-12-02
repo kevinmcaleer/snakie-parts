@@ -1,0 +1,54 @@
+# Merge a checked part into the community tier.
+#
+# Triggered by the "Check part" run finishing. This job is TRUSTED (it has a
+# write token), so it never checks out or runs anything from the pull request.
+# It re-derives every fact it acts on from the GitHub API:
+#   - which pull request: the open one whose head is the checked commit
+#   - what it changes: the API's file list, through the same single-part rule
+#   - that the check passed: the check run's own conclusion
+# The uploaded result.json is read only to quote the checker's messages back
+# in a comment, as plain text.
+name: Merge checked part
+
+on:
+  workflow_run:
+    workflows: [Check part]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: read
+
+jobs:
+  merge:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the catalogue's tools (default branch)
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch the check's result (data only)
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: check-result
+          path: check-result
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Decide and merge or explain
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+        run: node tools/merge-part.mjs

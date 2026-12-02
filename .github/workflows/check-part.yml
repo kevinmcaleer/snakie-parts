@@ -1,0 +1,80 @@
+# Check a contributed part.
+#
+# Runs on `pull_request`, so it gets a READ-ONLY token and no secrets, even for
+# pull requests from forks. The checker comes from the BASE branch (tools/ in
+# ./base), never from the pull request, and the contribution is checked out
+# into ./pr as data only: nothing in it is installed, imported or run.
+#
+# The result goes up as an artifact; the trusted "Merge checked part" workflow
+# reads it as data and decides whether to merge.
+name: Check part
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: check-part-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the catalogue's own checker (base branch)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - name: Get the contribution (as data)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install the checker's one dependency
+        working-directory: base/tools
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: List changed files and the author's waiting parts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          gh api "repos/$REPO/pulls/$PR/files?per_page=100" --paginate --jq '.[].filename' > changed.txt
+          gh api "repos/$REPO/pulls?state=open&per_page=100" --paginate \
+            --jq "[.[] | select(.user.login == env.AUTHOR)] | length" > open.txt
+          echo "$PR" > pr-number.txt
+          echo "Changed:"; cat changed.txt
+
+      - name: Check the part
+        id: check
+        run: |
+          node base/tools/check-parts.mjs --root pr --changed changed.txt \
+            --open-by-author "$(cat open.txt)" --out result.json
+
+      - name: Keep the result for the merge job
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-result
+          path: |
+            result.json
+            pr-number.txt
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,0 +1,13 @@
+{
+  "name": "snakie-parts-tools",
+  "private": true,
+  "type": "module",
+  "description": "Checks and index builder for the Snakie parts catalogue. The rules in part-checker.mjs are generated from kevinmcaleer/Snakie.",
+  "scripts": {
+    "check": "node check-parts.mjs --root .. --all",
+    "index": "node build-index.mjs --root .."
+  },
+  "dependencies": {
+    "yaml": "2.8.1"
+  }
+}

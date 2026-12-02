@@ -1,0 +1,180 @@
+id: tt-motor
+name: Yellow TT Motor
+description: The classic yellow-gearbox "TT" brushed DC gear motor — the standard drive motor bundled with almost every 2WD/4WD robot car chassis kit.
+manufacturer: Generic
+family: Motor
+tags:
+  - tt-motor
+  - dc-motor
+  - gearmotor
+  - robot-car
+  - chassis
+  - yellow
+package: THT
+pinSpacing: 2.54
+voltage: 3-6V
+properties:
+  gearRatio: 48:1 (kits also sell 1:120 / 1:298 variants)
+  noLoadSpeed: ~200 RPM @ 6V
+  shaft: D-shaft, 5mm dia
+version: 0.3.0
+pcbColor: "#0f5a2e"
+aspect: 0.518
+dimensions:
+  width: 36.6
+  height: 70.6
+shape:
+  kind: rect
+  cornerRadius: 0
+headers:
+  - edge: bottom
+    pins:
+      - name: VCC
+        type: pwr
+        x: 0.4639
+        y: 0.966
+      - name: GND
+        type: gnd
+        x: 0.5361
+        y: 0.966
+mountingHoles:
+  - x: 0.2475
+    y: 0.2918
+    diameter: 3
+  - x: 0.7525
+    y: 0.2918
+    diameter: 3
+shapes:
+  - kind: rect
+    x: 0.0
+    y: 0.1077
+    z: 0
+    fill: "#b6bbc1"
+    stroke: "#6b7075"
+    strokeWidth: 1
+    w: 0.2455
+    h: 0.0708
+  - kind: rect
+    x: 0.7545
+    y: 0.1077
+    z: 0
+    fill: "#b6bbc1"
+    stroke: "#6b7075"
+    strokeWidth: 1
+    w: 0.2455
+    h: 0.0708
+  - kind: circle
+    x: 0.5
+    y: 0.034
+    z: 4
+    fill: "#c9ccd1"
+    stroke: "#6b7075"
+    strokeWidth: 1
+    r: 0.027
+  - kind: rect
+    x: 0.2355
+    y: 0.0637
+    z: 0
+    fill: "#f2c50c"
+    stroke: "#a8790a"
+    strokeWidth: 1
+    w: 0.529
+    h: 0.4561
+    cornerRadius: 4
+  - kind: circle
+    x: 0.5
+    y: 0.1431
+    z: 1
+    fill: "#e0e0e0"
+    stroke: "#8a8f96"
+    strokeWidth: 1
+    r: 0.0541
+  - kind: rect
+    x: 0.2896
+    y: 0.3017
+    z: 1
+    fill: "#c99a0a"
+    stroke: none
+    strokeWidth: 0
+    w: 0.4208
+    h: 0.0297
+  - kind: rect
+    x: 0.2896
+    y: 0.4405
+    z: 1
+    fill: "#c99a0a"
+    stroke: none
+    strokeWidth: 0
+    w: 0.4208
+    h: 0.0297
+  - kind: rect
+    x: 0.3077
+    y: 0.5397
+    z: 0
+    fill: "#9aa0a6"
+    stroke: "#5b6066"
+    strokeWidth: 1
+    w: 0.3847
+    h: 0.3371
+    cornerRadius: 6
+  - kind: rect
+    x: 0.3377
+    y: 0.5793
+    z: 2
+    fill: "#c7ccd1"
+    stroke: none
+    strokeWidth: 0
+    w: 0.0481
+    h: 0.2578
+  - kind: rect
+    x: 0.3798
+    y: 0.8669
+    z: 2
+    fill: "#4a4f54"
+    stroke: none
+    strokeWidth: 0
+    w: 0.2404
+    h: 0.0397
+  - kind: rect
+    x: 0.4459
+    y: 0.8966
+    z: 3
+    fill: "#c0392b"
+    stroke: none
+    strokeWidth: 0
+    w: 0.0361
+    h: 0.0992
+  - kind: rect
+    x: 0.518
+    y: 0.8966
+    z: 3
+    fill: "#1c2227"
+    stroke: none
+    strokeWidth: 0
+    w: 0.0361
+    h: 0.0992
+help: help.md
+mesh: model.stl
+meshUnits: mm
+meshRotation:
+  - 0
+  - -90
+  - -90
+meshOffset:
+  - 0
+  - 19.3
+  - 11.2
+electrical:
+  model: consumer
+  maxCurrentA: 1.2
+  currentDrawA: 0.15
+  stallCurrentA: 1.2
+  terminals:
+    positive: VCC
+    negative: GND
+layerVisibility:
+  pcb: false
+  image: false
+  holes: true
+  pins: true
+  components: true

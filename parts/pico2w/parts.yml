@@ -1,0 +1,672 @@
+id: pico2w
+name: Raspberry Pi Pico 2 W
+description: RP2350 microcontroller board with CYW43439 2.4GHz wireless (Wi-Fi / BLE).
+manufacturer: Raspberry Pi
+family: Microcontroller
+tags:
+  - rp2350
+  - wifi
+  - pico
+package: THT
+pinSpacing: 2.54
+voltage: 1.8–5.5V
+partNumber: SC1634
+version: 1.1.0
+mcu: RP2350
+pcbColor: "#0f5a2e"
+aspect: 0.3943
+dimensions:
+  width: 21
+  height: 51
+headers:
+  - edge: left
+    pins:
+      - name: GP0
+        type: io
+        number: 1
+        gpio: 0
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.062475401036879596
+      - name: GP1
+        type: io
+        number: 2
+        gpio: 1
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: CSn
+          pwm: B
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.1086754010368796
+      - name: GND
+        type: gnd
+        number: 3
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.1548754010368796
+      - name: GP2
+        type: io
+        number: 4
+        gpio: 2
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.2010754010368796
+      - name: GP3
+        type: io
+        number: 5
+        gpio: 3
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: TX
+          pwm: B
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.2472754010368796
+      - name: GP4
+        type: io
+        number: 6
+        gpio: 4
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.2935754010368796
+      - name: GP5
+        type: io
+        number: 7
+        gpio: 5
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: CSn
+          pwm: B
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.3397754010368796
+      - name: GND
+        type: gnd
+        number: 8
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.3859754010368796
+      - name: GP6
+        type: io
+        number: 9
+        gpio: 6
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.43217540103687957
+      - name: GP7
+        type: io
+        number: 10
+        gpio: 7
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: TX
+          pwm: B
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.4783754010368796
+      - name: GP8
+        type: io
+        number: 11
+        gpio: 8
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.5245754010368796
+      - name: GP9
+        type: io
+        number: 12
+        gpio: 9
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: CSn
+          pwm: B
+        buses:
+          i2c: 0
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.5707754010368795
+      - name: GND
+        type: gnd
+        number: 13
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.6169754010368795
+      - name: GP10
+        type: io
+        number: 14
+        gpio: 10
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.6631754010368796
+      - name: GP11
+        type: io
+        number: 15
+        gpio: 11
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: TX
+          pwm: B
+        buses:
+          i2c: 1
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.7093754010368796
+      - name: GP12
+        type: io
+        number: 16
+        gpio: 12
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.7556754010368796
+      - name: GP13
+        type: io
+        number: 17
+        gpio: 13
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: CSn
+          pwm: B
+        buses:
+          i2c: 0
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.8018754010368796
+      - name: GND
+        type: gnd
+        number: 18
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.8480754010368796
+      - name: GP14
+        type: io
+        number: 19
+        gpio: 14
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.8942754010368796
+      - name: GP15
+        type: io
+        number: 20
+        gpio: 15
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: TX
+          pwm: B
+        buses:
+          i2c: 1
+          spi: 1
+        shape: castellated
+        rotation: 180
+        x: 0.09969704764229911
+        y: 0.9404754010368794
+  - edge: right
+    pins:
+      - name: VBUS
+        type: pwr
+        number: 40
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.062475401036879596
+      - name: VSYS
+        type: pwr
+        number: 39
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.1086754010368796
+      - name: GND
+        type: gnd
+        number: 38
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.1548754010368796
+      - name: 3V3_EN
+        type: other
+        number: 37
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.2010754010368796
+      - name: 3V3
+        type: pwr
+        number: 36
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.2472754010368796
+      - name: ADC_VREF
+        type: other
+        number: 35
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.2935754010368796
+      - name: GP28
+        type: io
+        number: 34
+        gpio: 28
+        capabilities:
+          - digital
+          - pwm
+          - adc
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 1
+          adc: 2
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.3397754010368796
+      - name: GND
+        type: gnd
+        number: 33
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.3859754010368796
+      - name: GP27
+        type: io
+        number: 32
+        gpio: 27
+        capabilities:
+          - digital
+          - pwm
+          - adc
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: TX
+          pwm: B
+        buses:
+          i2c: 1
+          spi: 1
+          adc: 1
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.43217540103687957
+      - name: GP26
+        type: io
+        number: 31
+        gpio: 26
+        capabilities:
+          - digital
+          - pwm
+          - adc
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 1
+          adc: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.4783754010368796
+      - name: RUN
+        type: other
+        number: 30
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.5245754010368796
+      - name: GP22
+        type: io
+        number: 29
+        gpio: 22
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.5707754010368795
+      - name: GND
+        type: gnd
+        number: 28
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.6169754010368795
+      - name: GP21
+        type: io
+        number: 27
+        gpio: 21
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: CSn
+          pwm: B
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.6631754010368796
+      - name: GP20
+        type: io
+        number: 26
+        gpio: 20
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.7093754010368796
+      - name: GP19
+        type: io
+        number: 25
+        gpio: 19
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: TX
+          pwm: B
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.7556754010368796
+      - name: GP18
+        type: io
+        number: 24
+        gpio: 18
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: SCK
+          pwm: A
+        buses:
+          i2c: 1
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.8018754010368796
+      - name: GND
+        type: gnd
+        number: 23
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.8480754010368796
+      - name: GP17
+        type: io
+        number: 22
+        gpio: 17
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SCL
+          spi: CSn
+          pwm: B
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.8942754010368796
+      - name: GP16
+        type: io
+        number: 21
+        gpio: 16
+        capabilities:
+          - digital
+          - pwm
+          - spi
+          - i2c
+        signals:
+          i2c: SDA
+          spi: RX
+          pwm: A
+        buses:
+          i2c: 0
+          spi: 0
+        shape: castellated
+        rotation: 0
+        x: 0.9030545479910713
+        y: 0.9404754010368794
+ledLabel: LED
+image: image.png
+imageLayer:
+  x: 0.038349914550781294
+  y: 0.010895316277623301
+  w: 0.9309969220842635
+  h: 0.9567124380906831
+help: help.md
+mesh: model.stl
+meshUnits: mm
+electrical:
+  model: regulator
+  maxCurrentA: 0.3
+  inputRail: VSYS
+  outputRail: 3V3
+  outputV: 3.3
+  dropoutV: 0.3
+layerVisibility:
+  pcb: false
+  image: true
+  holes: true
+  pins: true
+  components: true
