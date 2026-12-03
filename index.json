@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-02T21:53:41.280Z",
+ "built": "2026-12-03T15:06:24.764Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -1862,12 +1862,13 @@
    "name": "Raspberry Pi Zero 2 W",
    "tier": "verified",
    "score": {
-    "done": 5,
+    "done": 6,
     "total": 9
    },
    "files": [
     "image.png",
-    "parts.yml"
+    "parts.yml",
+    "rear.png"
    ],
    "description": "Tiny Linux computer: quad-core 64-bit Arm Cortex-A53 (RP3A0), 512 MB RAM, Wi-Fi + Bluetooth, 40-pin GPIO header. The Open Duck Mini's brain.",
    "manufacturer": "Raspberry Pi",
