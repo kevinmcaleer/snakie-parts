@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T16:44:20.639Z",
+ "built": "2026-12-03T16:47:52.017Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -318,18 +318,19 @@
    "name": "Adafruit QT Py RP2040",
    "tier": "verified",
    "score": {
-    "done": 5,
+    "done": 6,
     "total": 9
    },
    "files": [
     "image.png",
+    "model.stl",
     "parts.yml",
     "rear.png"
    ],
    "manufacturer": "Adafruit",
    "family": "Microcontroller",
    "image": "image.png",
-   "hash": "e6234cab13fba06df19b5bf0deeb1170621827887911a014a42c18c0aeaceeab"
+   "hash": "07d9079aa6d938c1c52b8bdf2b9c7ae992abf79597552b4896acac2ada31a2dd"
   },
   {
    "id": "arduino-motor-shield-rev3",
