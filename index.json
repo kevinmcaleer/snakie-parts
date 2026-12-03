@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T16:01:26.986Z",
+ "built": "2026-12-03T16:35:30.480Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -32,11 +32,12 @@
    "name": "2× 18650 Battery Holder (2S)",
    "tier": "verified",
    "score": {
-    "done": 5,
+    "done": 6,
     "total": 8
    },
    "files": [
     "image.png",
+    "model.stl",
     "parts.yml"
    ],
    "description": "Holder for two 18650 cells wired in series, giving 7.4 V nominal (8.4 V full) on red (+) and black (-) leads.",
@@ -50,7 +51,7 @@
     "power"
    ],
    "image": "image.png",
-   "hash": "55b2e3cc9c9464fb252180d4f685a27e5461a10d1e71597dae0bbe6077ebc834"
+   "hash": "a63528ed7c4d460df0dde928599916faa1055d31faa28f00276d1e2ed89d521a"
   },
   {
    "id": "bms-2s",
