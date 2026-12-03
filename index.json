@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T16:42:58.573Z",
+ "built": "2026-12-03T16:44:20.639Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -1867,14 +1867,15 @@
    "name": "Raspberry Pi Pico",
    "tier": "verified",
    "score": {
-    "done": 7,
+    "done": 8,
     "total": 8
    },
    "files": [
     "help.md",
     "image.png",
     "model.stl",
-    "parts.yml"
+    "parts.yml",
+    "rear.png"
    ],
    "description": "RP2040 microcontroller board (40-pin, same header layout as the Pico W / 2 W).",
    "manufacturer": "Raspberry Pi",
@@ -1884,7 +1885,7 @@
     "pico"
    ],
    "image": "image.png",
-   "hash": "2ae1ce784023e9220e3a3c734735640d2b3d51585b9feda3c5cbc25066a0acf4"
+   "hash": "8b0b84af133ba31017c28962696fa0a1ab4c2aeb7ca08fee3e89ab772760a616"
   },
   {
    "id": "pico2w",
