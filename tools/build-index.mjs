@@ -5,10 +5,11 @@
  * Writes index.json only when the parts in it changed (the build time alone
  * does not count), so the Action commits only real changes.
  */
+import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { parse } from 'yaml'
-import { buildCatalogueIndex, idList } from './part-checker.mjs'
+import { buildCatalogueIndex, idList, partHashText } from './part-checker.mjs'
 
 const i = process.argv.indexOf('--root')
 const root = resolve(i >= 0 ? process.argv[i + 1] : '.')
@@ -31,7 +32,14 @@ const folders = readdirSync(join(root, 'parts'))
     } catch {
       /* a broken part still lists, by its folder name */
     }
-    return { folder, part, files: list(join(root, 'parts', folder)) }
+    const files = list(join(root, 'parts', folder))
+    // A fingerprint of the folder, so Snakie can tell when a part it ships has
+    // been fixed here and fetch the new copy (Snakie's part-content-hash.ts).
+    const sha = (b) => createHash('sha256').update(b).digest('hex')
+    const hash = sha(
+      partHashText(files.map((path) => ({ path, sha256: sha(readFileSync(join(root, 'parts', folder, path))) })))
+    )
+    return { folder, part, files, hash }
   })
 
 const index = buildCatalogueIndex(folders, readList('verified.yml'), readList('hidden.yml'), new Date().toISOString())

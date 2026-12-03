@@ -1,4 +1,4 @@
-// GENERATED from kevinmcaleer/Snakie 0.93.44 by `npm run parts:checker`.
+// GENERATED from kevinmcaleer/Snakie 0.93.61 by `npm run parts:checker`.
 // Do not edit here: change src/shared/part-*.ts in Snakie and regenerate.
 const text = (v) => typeof v === "string" && v.trim() !== "";
 const positive = (v) => typeof v === "number" && Number.isFinite(v) && v > 0;
@@ -402,8 +402,19 @@ function catalogueIndexEntry(folder, part, files, verified) {
   return entry;
 }
 function buildCatalogueIndex(folders, verified, hidden, built) {
-  const parts = folders.filter((f) => !hidden.has(f.folder)).map((f) => catalogueIndexEntry(f.folder, f.part, f.files, verified)).sort((a, b) => a.name.localeCompare(b.name, "en"));
+  const parts = folders.filter((f) => !hidden.has(f.folder)).map((f) => {
+    const entry = catalogueIndexEntry(f.folder, f.part, f.files, verified);
+    if (f.hash) entry.hash = f.hash;
+    return entry;
+  }).sort((a, b) => a.name.localeCompare(b.name, "en"));
   return { schema: 1, built, parts };
+}
+function hashedFile(path) {
+  return path !== "" && !path.split("/").some((s) => s === "" || s.startsWith("."));
+}
+function partHashText(files) {
+  return files.filter((f) => hashedFile(f.path)).map((f) => ({ path: f.path.split("\\").join("/"), sha256: f.sha256.toLowerCase() })).sort((a, b) => a.path < b.path ? -1 : a.path > b.path ? 1 : 0).map((f) => `${f.sha256}  ${f.path}
+`).join("");
 }
 export {
   ALLOWED_CODE_HOSTS,
@@ -415,9 +426,11 @@ export {
   catalogueIndexEntry,
   checkCataloguePart,
   completenessSummary,
+  hashedFile,
   idList,
   isPlaceholderPinName,
   partCompleteness,
+  partHashText,
   singlePartChange,
   sniffImage,
   svgProblem,
