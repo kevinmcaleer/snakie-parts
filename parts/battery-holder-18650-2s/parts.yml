@@ -67,3 +67,4 @@ layerVisibility:
   holes: true
   pins: true
   components: true
+mesh: model.stl
