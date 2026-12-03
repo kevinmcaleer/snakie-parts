@@ -534,3 +534,5 @@ layerVisibility:
   holes: true
   pins: true
   components: true
+rear:
+  image: rear.png
