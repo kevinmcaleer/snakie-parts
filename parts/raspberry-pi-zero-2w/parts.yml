@@ -536,3 +536,4 @@ layerVisibility:
   components: true
 rear:
   image: rear.png
+mesh: model.stl
