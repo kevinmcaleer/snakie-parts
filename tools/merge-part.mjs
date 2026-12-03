@@ -72,6 +72,15 @@ if (canMerge) {
       '-f', `commit_title=Add part ${single.folder} (#${pr.number})`)
     comment(`Your part **${single.folder}** passed every check and is now in the community catalogue. Thank you!`)
     console.log(`Merged #${pr.number} (${single.folder}).`)
+    // Tidy up a branch Snakie made in this repo (the maintainer's own sends
+    // branch here instead of a fork). Fork branches are the contributor's.
+    if (pr.head.repo?.full_name === REPO && String(pr.head.ref).startsWith('snakie/')) {
+      try {
+        api(`repos/${REPO}/git/refs/heads/${pr.head.ref}`, '-X', 'DELETE')
+      } catch (err) {
+        console.log(`Could not delete branch ${pr.head.ref}: ${err.message}`)
+      }
+    }
   } catch (err) {
     console.log(`Merge refused: ${err.message}`)
     comment('Your part passed its checks, but it could not be merged automatically (the branch may have moved on). A maintainer will look at it.')
