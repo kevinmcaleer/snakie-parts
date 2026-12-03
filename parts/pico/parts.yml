@@ -79,3 +79,4 @@ headers:
       - { name: GND, type: gnd, number: 23, shape: castellated, rotation: 0, x: 0.942, y: 0.851 }
       - { name: GP17, type: io, number: 22, gpio: 17, capabilities: [digital, pwm, i2c, spi], signals: { pwm: B, i2c: SCL, spi: CSn }, buses: { i2c: 0, spi: 0 }, shape: castellated, rotation: 0, x: 0.942, y: 0.898 }
       - { name: GP16, type: io, number: 21, gpio: 16, capabilities: [digital, pwm, i2c, spi], signals: { pwm: A, i2c: SDA, spi: RX }, buses: { i2c: 0, spi: 0 }, shape: castellated, rotation: 0, x: 0.942, y: 0.945 }
+mesh: model.stl
