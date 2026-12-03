@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T15:44:06.303Z",
+ "built": "2026-12-03T16:01:26.986Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -24,7 +24,8 @@
     "power",
     "source"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "db87baa4c85882061366fe0b1f219924a7b15beac51898dd974f4a323c5b9942"
   },
   {
    "id": "battery-holder-18650-2s",
@@ -48,7 +49,8 @@
     "2s",
     "power"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "55b2e3cc9c9464fb252180d4f685a27e5461a10d1e71597dae0bbe6077ebc834"
   },
   {
    "id": "bms-2s",
@@ -72,7 +74,8 @@
     "2s",
     "power"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "7236f84ab87b1a5fed5eee076a2a7e79cafbfa93a0a6a4afc3e7039eb4b2a15e"
   },
   {
    "id": "robot-car-chassis-2wd",
@@ -100,7 +103,8 @@
     "kit",
     "acrylic"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "2625aa276f1b0e5ec3291162ac91fd1a2c4a2683b17c19b43054d139c22ff35d"
   },
   {
    "id": "battery-aa-4",
@@ -125,7 +129,8 @@
     "power",
     "source"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "8f327920a0a7696d8177130d0000c5573af6c49ca3e21fcafe25c3db65620f29"
   },
   {
    "id": "9v-battery",
@@ -149,7 +154,8 @@
     "pp3",
     "power"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "178d5539e952fddc626766a9e345730e7f77822d74b9f5856109135d5d010b9b"
   },
   {
    "id": "battery-9v",
@@ -172,7 +178,8 @@
     "9v",
     "pp3",
     "6lr61"
-   ]
+   ],
+   "hash": "867c5911d96de9208ca5b0d1bba07a3f9da763e433b60d9476675ff20401abd8"
   },
   {
    "id": "adafruit-feather-esp32-v2",
@@ -199,7 +206,8 @@
     "lipo",
     "stemma-qt"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "01c04601f49958b740a2c2846e7af259e87debd121bbf71a4466d1b68076dffb"
   },
   {
    "id": "adafruit-feather-esp32s3",
@@ -225,7 +233,8 @@
     "lipo",
     "stemma-qt"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "588e0f31a22b2c02873e06fce725cb05c93447715db3f121fb1f5462e69d3f44"
   },
   {
    "id": "adafruit-feather-nrf52840",
@@ -250,7 +259,8 @@
     "bluetooth",
     "lipo"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "de843c47f4d790c48b0b0a84770be9eef135398ab645ad31728895527b843315"
   },
   {
    "id": "adafruit-feather-rp2040",
@@ -275,7 +285,8 @@
     "lipo",
     "stemma-qt"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "3614b2642dccad144003953342528715428c9be287fcf3b0267bc6a5a03cbe30"
   },
   {
    "id": "adafruit-itsybitsy-rp2040",
@@ -298,7 +309,8 @@
     "itsybitsy",
     "adafruit"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "99bf611c3cb2528df362b2bc12b719442cdf71d152fb6b4b7d80b54450dd30da"
   },
   {
    "id": "adafruit-qt-py-rp2040",
@@ -315,7 +327,8 @@
    ],
    "manufacturer": "Adafruit",
    "family": "Microcontroller",
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "e6234cab13fba06df19b5bf0deeb1170621827887911a014a42c18c0aeaceeab"
   },
   {
    "id": "arduino-motor-shield-rev3",
@@ -344,7 +357,8 @@
     "stepper",
     "tinkerkit"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "09def908f53e2d2be17ee15a7bd3499aa3d7c47493e5aeb9fed53c066eb4a86a"
   },
   {
    "id": "arduino-nano-esp32",
@@ -362,7 +376,8 @@
    "description": "Arduino Nano ESP32 Microcontroller",
    "manufacturer": "Arduino",
    "family": "Microcontroller",
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "fd56b955c5e8620d6dc0645c96ce2b61b58235bdaa4ff7d1698821b29f9c71b7"
   },
   {
    "id": "arduino-uno-q",
@@ -392,7 +407,8 @@
     "qwiic",
     "3v3"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "eb78f4276fcd36af1bcfce62717e6f930b0c9a07aefb3379a7c23fa990752dae"
   },
   {
    "id": "arduino-uno-r3",
@@ -418,7 +434,8 @@
     "avr",
     "5v"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "4386963999174b05ef189e365b564b0755a81f193c06a01be3d746087e2ff5cd"
   },
   {
    "id": "arduino-uno-r4-minima",
@@ -444,7 +461,8 @@
     "renesas",
     "5v"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "c2e6e7fa9ed5c70f49cf6d2932af20cce70df6fc1485269f1e7adf871c804940"
   },
   {
    "id": "arduino-uno-r4-wifi",
@@ -473,7 +491,8 @@
     "qwiic",
     "5v"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "fdd17a25688d8d3e992d1b546f18d5309d26de9c2c3e274bd7b555d42f06e969"
   },
   {
    "id": "bench-psu",
@@ -495,7 +514,8 @@
     "supply",
     "bench",
     "source"
-   ]
+   ],
+   "hash": "6e0941ac07983533354c875e56f85b83fa149faaca6a219761483391c0d70b4c"
   },
   {
    "id": "bme280",
@@ -521,7 +541,8 @@
     "temperature",
     "pressure",
     "humidity"
-   ]
+   ],
+   "hash": "3f412209e004ac9895326fee8b4c4f5e96f666a1bade0d95605cca6f57339d46"
   },
   {
    "id": "bno055",
@@ -548,7 +569,8 @@
     "gyroscope",
     "magnetometer"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "bc8751fbd1a6d0d5bdec174550ecf4cd8a98278fc4d6a187d667aa54208b3c03"
   },
   {
    "id": "breadboard-400",
@@ -573,7 +595,8 @@
     "solderless",
     "half-size"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "5ad431059ed18ca432056193426d2a947a14d4f2ec2bffd06b755b88b77b7913"
   },
   {
    "id": "battery-coin-cr2032",
@@ -595,7 +618,8 @@
     "cr2032",
     "power",
     "source"
-   ]
+   ],
+   "hash": "7f3b5d3e11293a0971d8c479a1ce3b56b753a4ebb09d0d24e829ca5fc2b28888"
   },
   {
    "id": "cytron-maker-pi-rp2040",
@@ -620,7 +644,8 @@
     "grove",
     "motor-driver"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "d3a9f9f0ecc77183960d9051ba1301dea6eabea5fa46bd8857ce7d44999e341b"
   },
   {
    "id": "power-switch",
@@ -644,7 +669,8 @@
     "power",
     "input"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "67d96912326074f4808b39d0b494b4256a9387422d4352efc580480a16019661"
   },
   {
    "id": "dupont-1",
@@ -665,7 +691,8 @@
     "connector",
     "plug",
     "dupont"
-   ]
+   ],
+   "hash": "63486f53327df733b0a79c7d6cc2441d766e214fe586a898e1de62c002dd0778"
   },
   {
    "id": "dupont-3",
@@ -686,7 +713,8 @@
     "connector",
     "plug",
     "dupont"
-   ]
+   ],
+   "hash": "052de515ce29a3003e5540b13c989bafcaa51f68806fa1c6f5b26753e335f74f"
   },
   {
    "id": "esp32-devkit",
@@ -709,7 +737,8 @@
     "wifi",
     "bluetooth"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "e6bbd4531b277e035627dca248b463c874b59d8180112f91d41b1047f29a2a67"
   },
   {
    "id": "esp32-12f",
@@ -730,7 +759,8 @@
    "tags": [
     "esp32"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "b19fed08cf3923d674be03c99511246177104a661c1381a1b3bc2168b90c67f1"
   },
   {
    "id": "sts3215-bus-servo",
@@ -756,7 +786,8 @@
     "motor",
     "serial"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "8f33a77ae437e148a6429c047a7d2a455ef41525b95ce1d292b040a5ccef461f"
   },
   {
    "id": "fundumoto-motor-shield",
@@ -785,7 +816,8 @@
     "fundumoto",
     "keyes"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "189eb57b37e723ed539a1d73bf7e0a3aea3fa3954f1f1cc6b97b047b78b3a8cf"
   },
   {
    "id": "grove-6axis-lsm6ds3",
@@ -810,7 +842,8 @@
     "gyroscope",
     "i2c",
     "lsm6ds3"
-   ]
+   ],
+   "hash": "3ebf3d31577c4b4429ae29944594dd98614854867a9fd802ebe6253c0b42db32"
   },
   {
    "id": "grove-button",
@@ -832,7 +865,8 @@
     "button",
     "switch",
     "digital"
-   ]
+   ],
+   "hash": "e8534d3ed4d020c3377d3bcbc2e9b712fe8b0ed7b039e31cf2930bcebf646696"
   },
   {
    "id": "grove-buzzer",
@@ -855,7 +889,8 @@
     "piezo",
     "sound",
     "pwm"
-   ]
+   ],
+   "hash": "33c5a07e2485b6887a1e9ce7e46477eda366ebfea0151174257dd0489f3b9035"
   },
   {
    "id": "grove-i2c-motor-tb6612",
@@ -879,7 +914,8 @@
     "driver",
     "i2c",
     "tb6612"
-   ]
+   ],
+   "hash": "81cf16237beddda88342a8dc1e23e06c17902bb50871702c442aedf3871eb394"
   },
   {
    "id": "grove-led-bar",
@@ -903,7 +939,8 @@
     "bargraph",
     "my9221",
     "digital"
-   ]
+   ],
+   "hash": "6daf3a740cd92817d2d8aae38a4116c0fcfea728ab180a5226d0c62cfa41ca3f"
   },
   {
    "id": "grove-red-led",
@@ -930,7 +967,8 @@
     "digital",
     "pwm"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "63300e73cf08e7ea766ab516ff8c3bd2277039f845d0966cdff72f11daee582c"
   },
   {
    "id": "grove-ultrasonic-ranger",
@@ -954,7 +992,8 @@
     "distance",
     "range",
     "digital"
-   ]
+   ],
+   "hash": "48dc637cbe9d2939557b614b9c6accf70cfe57066c945802ee79b184aa77a9a7"
   },
   {
    "id": "hc-sr04",
@@ -976,7 +1015,8 @@
    "tags": [
     "ultrasonic"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "cd814bb1297b665bcd474bd5f8ea5267e94035a09c25212ad8fdd2192f87fe73"
   },
   {
    "id": "buck-5v",
@@ -999,7 +1039,8 @@
     "5v",
     "power",
     "dc-dc"
-   ]
+   ],
+   "hash": "18869057bad28e6aa4860c0e312a9f9edd26397d1ef92464c12b967dbf53051d"
   },
   {
    "id": "icm20948",
@@ -1024,7 +1065,8 @@
     "accelerometer",
     "gyroscope",
     "magnetometer"
-   ]
+   ],
+   "hash": "83baba940ba5d15318d0e3aa22c81ae411c0e1efde0433d1bc9d9bf76810b59f"
   },
   {
    "id": "jst-ph-2",
@@ -1045,7 +1087,8 @@
     "connector",
     "plug",
     "jst-ph"
-   ]
+   ],
+   "hash": "cdfd3928a12538e466e05102521b76461170e9df19a137abb0369a51902cee06"
   },
   {
    "id": "jst-sh-4",
@@ -1066,7 +1109,8 @@
     "connector",
     "plug",
     "jst-sh"
-   ]
+   ],
+   "hash": "5b789a2cd87d51fcb98a663e5d110b576e9bbfbc7643ccc59bbf832ce7a93d2c"
   },
   {
    "id": "jst-xh-2",
@@ -1087,7 +1131,8 @@
     "connector",
     "plug",
     "jst-xh"
-   ]
+   ],
+   "hash": "3962c26077d15b9033d17e90d4343e95fcb23b289f1810b773114c41ed89a6a7"
   },
   {
    "id": "jst-xh-3",
@@ -1108,7 +1153,8 @@
     "connector",
     "plug",
     "jst-xh"
-   ]
+   ],
+   "hash": "3c5047a28e6cfdfd0de43e1104f858bd2bc86bb11f687f9ddd9374b7de5c54da"
   },
   {
    "id": "jst-xh-4",
@@ -1129,7 +1175,8 @@
     "connector",
     "plug",
     "jst-xh"
-   ]
+   ],
+   "hash": "2d3b4a5a1160616f17600bfdd4bf1c8fa0c87619417c7fc63507c228aeb6831b"
   },
   {
    "id": "battery-lipo-1s",
@@ -1152,7 +1199,8 @@
     "power",
     "source"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "d99b266c86a52263c842491ea4cbd1733c6e623e2d561148fe182ec669468fdf"
   },
   {
    "id": "battery-lipo-2s",
@@ -1175,7 +1223,8 @@
     "power",
     "source"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "08679c056e0caff045b6297dfda1b7905dc6451bdf30d48a500ec6d2a3876a70"
   },
   {
    "id": "modulino-buttons",
@@ -1203,7 +1252,8 @@
     "button",
     "led"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "bbff972a0de83d486e3f54adc4897924d92383b0ea86f1be8cf162a7bfa8815a"
   },
   {
    "id": "modulino-buzzer",
@@ -1233,7 +1283,8 @@
     "piezo",
     "sound"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "632f7576fafc6d976163afb09608dcc20f5a74d9a433814ea6b639ca0ebe6a42"
   },
   {
    "id": "modulino-distance",
@@ -1263,7 +1314,8 @@
     "vl53l4cd",
     "sensor"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "24b71be6a2e5d17728365bf7fba2cec6530a8ad305d1fb954f90d64a62da15f7"
   },
   {
    "id": "modulino-joystick",
@@ -1292,7 +1344,8 @@
     "thumbstick",
     "input"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "c679155d077bd3f753ab355a7b509a32f5a86e02cbbddf6d3f7c44efdb2d7e6b"
   },
   {
    "id": "modulino-knob",
@@ -1322,7 +1375,8 @@
     "knob",
     "input"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "b9845cbbd5897a2318892e2393f6245b1d1f3a6915506c54c41d4341702ff90a"
   },
   {
    "id": "modulino-latch-relay",
@@ -1352,7 +1406,8 @@
     "bistable",
     "output"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "afdd03bba8c7fdfaa2da64cba19704c00b307b4f6dc400635bd6799ceed22bd4"
   },
   {
    "id": "modulino-led-matrix",
@@ -1378,7 +1433,8 @@
     "arduino",
     "matrix"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "26b923601f38197b3b1099725e0ca3d133a7c7a4e01cc8d5e7e8be0727017d96"
   },
   {
    "id": "modulino-light",
@@ -1409,7 +1465,8 @@
     "ltr-381rgb",
     "sensor"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "2e77c35d401d59f37c270852ecd197c25429357e8400f8be93e3756ff6501af0"
   },
   {
    "id": "modulino-motors",
@@ -1439,7 +1496,8 @@
     "stepper",
     "max22211"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "2ac87121ba4f386a4af60468ad8527d5307846c86ad1a2a563cb6a4b1909201d"
   },
   {
    "id": "modulino-movement",
@@ -1470,7 +1528,8 @@
     "lsm6dsox",
     "sensor"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "c7ff53ea0f5873ffc141b4c27e8c78a17b3b49a19997561cf2e20f4818422bc0"
   },
   {
    "id": "modulino-pixels",
@@ -1500,7 +1559,8 @@
     "led",
     "output"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "9dccf14efd56b5388f756b68fe33e011f7aa8e2ea42326b1216374b5b66bac8b"
   },
   {
    "id": "modulino-thermo",
@@ -1531,7 +1591,8 @@
     "hs3003",
     "sensor"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "4a506cca89776c6be075331a81a6c713fd9a8085c00806bad1651e8bd8d72c78"
   },
   {
    "id": "modulino-vibro",
@@ -1561,7 +1622,8 @@
     "motor",
     "output"
    ],
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "4a6d97ad75f73b4557c1c1185324759df6fe8b909c21568b93bb863478c5cf16"
   },
   {
    "id": "molex-5264-3",
@@ -1582,7 +1644,8 @@
     "connector",
     "plug",
     "molex-5264"
-   ]
+   ],
+   "hash": "4f15500b36b43faadf2a625049ab5a8fb80e3a1ed4d430a3c41eb746cf5c5e17"
   },
   {
    "id": "mx1508",
@@ -1599,7 +1662,8 @@
     "parts.yml"
    ],
    "family": "Breakout",
-   "image": "image.jpg"
+   "image": "image.jpg",
+   "hash": "1db6df77cb82078de383a59ee4f163db64d5f8cf88425fb458769d54b5c0cca0"
   },
   {
    "id": "n20-motor",
@@ -1617,7 +1681,8 @@
    ],
    "manufacturer": "Generic",
    "family": "Motor",
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "8b850d705168d24e2c10bebcb9bb44f3eb634d5fc9a61e2bcd597761fa3d6f08"
   },
   {
    "id": "pca9685",
@@ -1639,7 +1704,8 @@
     "led",
     "servo"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "0da45294bf6f916f759caad80ca8516fb53fce9d187a7a747feb0aefb78693db"
   },
   {
    "id": "pico-carrier-base",
@@ -1653,7 +1719,8 @@
     "parts.yml"
    ],
    "description": "A generic carrier a Raspberry Pi Pico plugs into — its 40-pin socket is broken out as a footprint you can wire to.",
-   "family": "Microcontroller"
+   "family": "Microcontroller",
+   "hash": "12ad754bcf07b152ba9d56fc2102dd7ca617573e82950c8ea4620996a5216dd3"
   },
   {
    "id": "motor2040",
@@ -1676,7 +1743,8 @@
     "encoder",
     "robotics",
     "pimoroni"
-   ]
+   ],
+   "hash": "62146b179e30e5106e2ab449774733b7ececfb99ab7cb8f8da99eaa93c627c5b"
   },
   {
    "id": "pimoroni-pico-lipo-2",
@@ -1699,7 +1767,8 @@
     "pico",
     "lipo"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "8fa245d85c8547ed19e763e1e4cf596171cfc598d65431213db9c16cf9d6ddd5"
   },
   {
    "id": "pimoroni-pico-lipo-2-xl-w",
@@ -1723,7 +1792,8 @@
     "pico",
     "lipo"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "ee36793f4e070364081ffb49eb7a0873e51c743b400aedb06a665873ed2aba36"
   },
   {
    "id": "servo2040",
@@ -1748,7 +1818,8 @@
     "robotics",
     "pimoroni"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "9f9981eb5e77de09cc0083c35a96d65c7435defafc5ff15b8fd9810e5b696411"
   },
   {
    "id": "tiny2350",
@@ -1766,7 +1837,8 @@
    "description": "RP2350A in a tiny castellated board with an RGB LED + USB-C",
    "manufacturer": "Pimoroni",
    "family": "Microcontroller",
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "93b228a377ad9c244f07aca11b575f13be9577ae269a1ae987cb8a0245be75f9"
   },
   {
    "id": "potentiometer",
@@ -1786,7 +1858,8 @@
     "potentiometer",
     "analog",
     "adc"
-   ]
+   ],
+   "hash": "483a1c87cc4408f389452765b8349dd8471a27bf5d3a82d5fb3d98a91f1f2175"
   },
   {
    "id": "pico",
@@ -1808,7 +1881,8 @@
     "rp2040",
     "pico"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "02c4e34fd1317dc7adb1eeaf2b94741acad7275dafa60c9f36434f49e9b837b9"
   },
   {
    "id": "pico2w",
@@ -1832,7 +1906,8 @@
     "wifi",
     "pico"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "0a5294b0ba67b0a7bdbaa3372ef43c7c69bb61652466ba7b8147e7d6b0206651"
   },
   {
    "id": "pico-w",
@@ -1855,7 +1930,8 @@
     "wifi",
     "pico"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "49bd501fefa99477787eef4b226713ff042365b9ee382d10bea94e5b92740229"
   },
   {
    "id": "raspberry-pi-zero-2w",
@@ -1883,7 +1959,8 @@
     "bluetooth",
     "sbc"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "e870702ad4a40a0eb96a3218d5ec88237ae4e70e20cecbb850f14a6d62ec79dd"
   },
   {
    "id": "rcwl-1601",
@@ -1906,7 +1983,8 @@
     "distance",
     "hc-sr04-compatible"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "81411c0c34b911cf4f34a37565b7d103f2a006474edc0140d7a3bbe439f843aa"
   },
   {
    "id": "seeed-xiao-rp2040",
@@ -1929,7 +2007,8 @@
     "seeed",
     "microcontroller"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "9b4cee337633dd707da8e17b53a529585c08cd9565b9a81dc573e962e7a698d9"
   },
   {
    "id": "seeed-xiao-rp2350",
@@ -1952,7 +2031,8 @@
     "seeed",
     "microcontroller"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "19d92fa85380763fbc10150967c12217c71853e120390477a011983d009c0791"
   },
   {
    "id": "seeed-xiao-expansion-base",
@@ -1978,7 +2058,8 @@
     "grove",
     "oled"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "ea845f5ebe19a2f21e6bd552c93661a6a958ba2ba2722b4ec5b315f2f91fc884"
   },
   {
    "id": "sg90",
@@ -2003,7 +2084,8 @@
     "pwm",
     "motor"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "f0201420d155878b51bc351cb0f7a77190e016dbfe2cecfbd69ce663ae6cc2fe"
   },
   {
    "id": "ss-10-microswitch",
@@ -2025,7 +2107,8 @@
     "limit",
     "contact",
     "input"
-   ]
+   ],
+   "hash": "f6567bde1081a571c763003541b2304e91280d5b0c9429cf64bc40f27604cc53"
   },
   {
    "id": "usb-c-charger-2s",
@@ -2049,7 +2132,8 @@
     "li-ion",
     "power"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "3c973485d53ed93c0746d4a20ab82fe4ebed96a6c786d73c19e731de3124ece1"
   },
   {
    "id": "waveshare-bus-servo-adapter",
@@ -2076,7 +2160,8 @@
     "uart",
     "sts3215"
    ],
-   "image": "image.png"
+   "image": "image.png",
+   "hash": "bfdaa4a08fa48dc7d7d704f9323d1b75641197c5309eb8b917fd382581dae12d"
   },
   {
    "id": "tt-motor",
@@ -2101,7 +2186,8 @@
     "robot-car",
     "chassis",
     "yellow"
-   ]
+   ],
+   "hash": "1259747d5dc25dd1e91c6c5fbd36ddf41734f68e767e0fb6582aa56cdc2c4b02"
   }
  ]
 }
