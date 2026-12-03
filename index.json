@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T15:06:24.764Z",
+ "built": "2026-12-03T15:12:59.859Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -1862,11 +1862,12 @@
    "name": "Raspberry Pi Zero 2 W",
    "tier": "verified",
    "score": {
-    "done": 6,
+    "done": 7,
     "total": 9
    },
    "files": [
     "image.png",
+    "model.stl",
     "parts.yml",
     "rear.png"
    ],
