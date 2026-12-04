@@ -357,3 +357,4 @@ layerVisibility:
   pins: true
   components: true
 mesh: model.stl
+description: "This is a Raspberry Pi RP2040 powered microcontroller board from Adafruit and packs quite a punch for is smol size."
