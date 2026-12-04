@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-03T16:47:52.017Z",
+ "built": "2026-12-04T11:27:37.094Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -318,7 +318,7 @@
    "name": "Adafruit QT Py RP2040",
    "tier": "verified",
    "score": {
-    "done": 6,
+    "done": 7,
     "total": 9
    },
    "files": [
@@ -327,10 +327,11 @@
     "parts.yml",
     "rear.png"
    ],
+   "description": "This is a Raspberry Pi RP2040 powered microcontroller board from Adafruit and packs quite a punch for is smol size.",
    "manufacturer": "Adafruit",
    "family": "Microcontroller",
    "image": "image.png",
-   "hash": "07d9079aa6d938c1c52b8bdf2b9c7ae992abf79597552b4896acac2ada31a2dd"
+   "hash": "8a15385c0c736281bfab30544d6cd09cabdc4b6d299e83d4aa32514d4cd9822a"
   },
   {
    "id": "arduino-motor-shield-rev3",
