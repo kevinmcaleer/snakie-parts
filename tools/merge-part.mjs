@@ -64,6 +64,38 @@ const comment = (body) => {
   else api(`repos/${REPO}/issues/${pr.number}/comments`, '-f', `body=${text}`)
 }
 
+/**
+ * When a Snakie send merges, close the same person's OLDER pull requests that
+ * sent the same thing for the same part (branches `snakie/<part>-<item>-…`):
+ * the newer copy has just won, and the older one would only clash with it.
+ * A different item (a model while a photo waits) is left alone.
+ */
+function closeReplaced(folder) {
+  const ref = String(pr.head.ref)
+  const prefix = `snakie/${folder}-`
+  if (!ref.startsWith(prefix)) return
+  const item = ref.slice(prefix.length).replace(/-[a-z0-9]+$/, '')
+  if (!item) return
+  for (const other of pages(`repos/${REPO}/pulls?state=open`)) {
+    if (other.number >= pr.number || other.user.login !== pr.user.login) continue
+    const oref = String(other.head.ref)
+    if (!oref.startsWith(`${prefix}${item}-`) || oref.slice(`${prefix}${item}-`.length).includes('-')) continue
+    try {
+      api(`repos/${REPO}/issues/${other.number}/comments`, '-f',
+        `body=${MARK}\nA newer copy of this was sent in #${pr.number} and is now in the catalogue, so this one is closed.`)
+      api(`repos/${REPO}/pulls/${other.number}`, '-X', 'PATCH', '-f', 'state=closed')
+      console.log(`Closed #${other.number}: replaced by #${pr.number}.`)
+      if (other.head.repo?.full_name === REPO) {
+        try {
+          api(`repos/${REPO}/git/refs/heads/${other.head.ref}`, '-X', 'DELETE')
+        } catch {}
+      }
+    } catch (err) {
+      console.log(`Could not close #${other.number}: ${err.message}`)
+    }
+  }
+}
+
 const canMerge = CONCLUSION === 'success' && single.ok && added && waiting <= MAX_OPEN
 
 if (canMerge) {
@@ -72,6 +104,7 @@ if (canMerge) {
       '-f', `commit_title=Add part ${single.folder} (#${pr.number})`)
     comment(`Your part **${single.folder}** passed every check and is now in the community catalogue. Thank you!`)
     console.log(`Merged #${pr.number} (${single.folder}).`)
+    closeReplaced(single.folder)
     // Tidy up a branch Snakie made in this repo (the maintainer's own sends
     // branch here instead of a fork). Fork branches are the contributor's.
     if (pr.head.repo?.full_name === REPO && String(pr.head.ref).startsWith('snakie/')) {
@@ -83,7 +116,10 @@ if (canMerge) {
     }
   } catch (err) {
     console.log(`Merge refused: ${err.message}`)
-    comment('Your part passed its checks, but it could not be merged automatically (the branch may have moved on). A maintainer will look at it.')
+    comment(
+      'Your part passed its checks, but another change to this part was added while it waited, so the two clash. ' +
+        'Send it again from Snakie and it will go on top of the latest copy; a maintainer can also merge it by hand.'
+    )
   }
   process.exit(0)
 }
