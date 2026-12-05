@@ -17,7 +17,7 @@
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync, openSync, readSync, closeSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { parse } from 'yaml'
-import { checkCataloguePart, singlePartChange } from './part-checker.mjs'
+import { aliasClashes, checkCataloguePart, singlePartChange } from './part-checker.mjs'
 
 const args = process.argv.slice(2)
 const opt = (name) => {
@@ -100,6 +100,27 @@ if (all) {
 }
 
 const results = folders.map(checkFolder)
+
+// Aliases (#1446): an old name may not be another part's id or alias. Checked
+// across the whole catalogue, but only problems naming a checked part count.
+{
+  const everyone = readdirSync(join(root, 'parts'))
+    .filter((d) => existsSync(join(root, 'parts', d, 'parts.yml')))
+    .map((id) => {
+      try {
+        const p = parse(readFileSync(join(root, 'parts', id, 'parts.yml'), 'utf8'), { maxAliasCount: 20 })
+        return { id, aliases: p?.aliases }
+      } catch {
+        return { id }
+      }
+    })
+  for (const clash of aliasClashes(everyone)) {
+    const r = results.find((x) => clash.startsWith(`${x.folder}:`))
+    if (!r) continue
+    r.problems.push({ code: 'alias', file: 'parts.yml', message: clash })
+    r.ok = false
+  }
+}
 const general = []
 if (single && !single.ok) {
   general.push(

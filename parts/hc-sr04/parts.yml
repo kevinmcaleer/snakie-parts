@@ -7,7 +7,7 @@ tags:
   - ultrasonic
 package: THT
 pinSpacing: 2.54
-voltage: 3.3V
+voltage: 5V
 version: 0.3.1
 pcbColor: "#0f5a2e"
 aspect: 0.5

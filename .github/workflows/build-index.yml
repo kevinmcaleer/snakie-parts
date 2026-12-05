@@ -6,7 +6,7 @@ name: Build index
 on:
   push:
     branches: [main]
-    paths: ['parts/**', 'verified.yml', 'hidden.yml', 'tools/**']
+    paths: ['parts/**', 'verified.yml', 'hidden.yml', 'credits.yml', 'usage.json', 'tools/**']
   workflow_run:
     workflows: [Merge checked part]
     types: [completed]
@@ -27,6 +27,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          # Full history, so each part gets the commit that last changed it.
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20

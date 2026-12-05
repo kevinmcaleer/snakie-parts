@@ -12,6 +12,10 @@ name: Check part
 on:
   pull_request:
     branches: [main]
+  # A part's author or a maintainer approving a held change (#1451) runs the
+  # check again, and the merge job after it sees the approval.
+  pull_request_review:
+    types: [submitted]
 
 permissions:
   contents: read
