@@ -1,0 +1,604 @@
+# Who added what to each part. Written by the merge job; to change or remove
+# your credit name, report the part.
+9v-battery:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+adafruit-feather-esp32-v2:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+adafruit-feather-esp32s3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+adafruit-feather-nrf52840:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+adafruit-feather-rp2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+adafruit-itsybitsy-rp2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+adafruit-qt-py-rp2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+arduino-motor-shield-rev3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+arduino-nano-esp32:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+arduino-uno-q:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+arduino-uno-r3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+arduino-uno-r4-minima:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+arduino-uno-r4-wifi:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-18650:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-9v:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-aa-4:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-coin-cr2032:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-holder-18650-2s:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-lipo-1s:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+battery-lipo-2s:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+bench-psu:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+bme280:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+bms-2s:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+bno055:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+breadboard-400:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+buck-5v:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+cytron-maker-pi-rp2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+dupont-1:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+dupont-3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+esp32-12f:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+esp32-devkit:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+fundumoto-motor-shield:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-6axis-lsm6ds3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-button:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-buzzer:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-i2c-motor-tb6612:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-led-bar:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-red-led:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+grove-ultrasonic-ranger:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+hc-sr04:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+icm20948:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+jst-ph-2:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+jst-sh-4:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+jst-xh-2:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+jst-xh-3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+jst-xh-4:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-buttons:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-buzzer:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-distance:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-joystick:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-knob:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-latch-relay:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-led-matrix:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-light:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-motors:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-movement:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-pixels:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-thermo:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+modulino-vibro:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+molex-5264-3:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+motor2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+mx1508:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+n20-motor:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pca9685:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pico:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pico-carrier-base:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pico-w:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pico2w:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pimoroni-pico-lipo-2:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+pimoroni-pico-lipo-2-xl-w:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+potentiometer:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+power-switch:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+raspberry-pi-zero-2w:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+rcwl-1601:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+robot-car-chassis-2wd:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+seeed-xiao-expansion-base:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+seeed-xiao-rp2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+seeed-xiao-rp2350:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+servo2040:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+sg90:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+ss-10-microswitch:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+sts3215-bus-servo:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+tiny2350:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+tt-motor:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+usb-c-charger-2s:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02
+waveshare-bus-servo-adapter:
+  - name: Kev
+    login: kevinmcaleer
+    made: true
+    what:
+      - the part
+    date: 2026-12-02

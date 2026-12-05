@@ -1,5 +1,7 @@
 id: n20-motor
 name: N20 Motor
+aliases:
+  - "n20"
 manufacturer: Generic
 family: Motor
 package: THT

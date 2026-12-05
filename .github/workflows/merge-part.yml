@@ -6,6 +6,9 @@
 #   - which pull request: the open one whose head is the checked commit
 #   - what it changes: the API's file list, through the same single-part rule
 #   - that the check passed: the check run's own conclusion
+#   - additive or changing (#1451): the part's parts.yml on main and at the
+#     checked commit, read through the API as data, and the PR's reviews
+# After a merge it adds the contributor to credits.yml on main (#1452).
 # The uploaded result.json is read only to quote the checker's messages back
 # in a comment, as plain text.
 name: Merge checked part
@@ -23,7 +26,7 @@ permissions:
 
 jobs:
   merge:
-    if: github.event.workflow_run.event == 'pull_request'
+    if: github.event.workflow_run.event == 'pull_request' || github.event.workflow_run.event == 'pull_request_review'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -35,6 +38,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+
+      - name: Install the tools' one dependency (yaml)
+        working-directory: tools
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Fetch the check's result (data only)
         uses: actions/download-artifact@v4
