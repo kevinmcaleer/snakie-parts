@@ -1,6 +1,8 @@
 # Open Duck Mini v2 part, built with the build-part-from-image skill.
 id: raspberry-pi-zero-2w
 name: Raspberry Pi Zero 2 W
+aliases:
+  - "pi-zero-2-w"
 description: 'Tiny Linux computer: quad-core 64-bit Arm Cortex-A53 (RP3A0), 512 MB RAM, Wi-Fi + Bluetooth,
   40-pin GPIO header. The Open Duck Mini''s brain.'
 manufacturer: Raspberry Pi

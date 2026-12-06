@@ -9,7 +9,8 @@
  */
 import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync } from 'node:fs'
-import { singlePartChange } from './part-checker.mjs'
+import { parse, stringify } from 'yaml'
+import { addCredit, canApproveChange, classifyPartChange, readCredits, singlePartChange } from './part-checker.mjs'
 
 const { REPO, HEAD_SHA, CONCLUSION } = process.env
 const MAX_OPEN = 3
@@ -96,14 +97,96 @@ function closeReplaced(folder) {
   }
 }
 
-const canMerge = CONCLUSION === 'success' && single.ok && added && waiting <= MAX_OPEN
+// --- Additive or changing (#1451) -------------------------------------------
+// Compare the catalogue's copy of the part with the pull request's, as parsed
+// YAML read through the API (data only). Adding to a part merges; changing an
+// existing pin, address, voltage or driver waits for the part's author or a
+// maintainer to approve this commit.
+const folderFiles = (ref) => {
+  try {
+    const list = api(`repos/${REPO}/contents/parts/${single.folder}?ref=${ref}`)
+    return Array.isArray(list) ? list.filter((f) => f.type === 'file').map((f) => ({ path: f.name, sha: f.sha })) : []
+  } catch {
+    return null // not there: a new part
+  }
+}
+const partYaml = (ref) => {
+  try {
+    const f = api(`repos/${REPO}/contents/parts/${single.folder}/parts.yml?ref=${ref}`)
+    return parse(Buffer.from(f.content, 'base64').toString('utf8'), { maxAliasCount: 20 })
+  } catch {
+    return null
+  }
+}
+const readCreditsFile = () => {
+  try {
+    const f = api(`repos/${REPO}/contents/credits.yml?ref=main`)
+    return { sha: f.sha, credits: readCredits(parse(Buffer.from(f.content, 'base64').toString('utf8'))) }
+  } catch {
+    return { sha: null, credits: {} }
+  }
+}
+let change = null
+let creditsFile = { sha: null, credits: {} }
+let approvedBy = null
+if (single.ok && single.folder) {
+  const before = folderFiles('main')
+  change = classifyPartChange(before ? partYaml('main') : null, partYaml(HEAD_SHA), before ?? [], folderFiles(HEAD_SHA) ?? [])
+  creditsFile = readCreditsFile()
+  const credits = creditsFile.credits[single.folder]
+  if (change.kind === 'changing') {
+    if (canApproveChange(pr.user.login, credits)) approvedBy = pr.user.login
+    else {
+      const reviews = pages(`repos/${REPO}/pulls/${pr.number}/reviews`)
+      const ok = reviews.find(
+        (r) => r.state === 'APPROVED' && r.commit_id === HEAD_SHA && r.user && canApproveChange(r.user.login, credits)
+      )
+      if (ok) approvedBy = ok.user.login
+    }
+  }
+}
+const held = change?.kind === 'changing' && !approvedBy
+
+/** Record the contributor in credits.yml on main (#1452). Best effort. */
+function recordCredit() {
+  if (!change || change.kind === 'none' || !single.folder) return
+  try {
+    const login = pr.user.login
+    let name = login
+    try {
+      name = api(`users/${login}`)?.name || login
+    } catch {}
+    const fresh = readCreditsFile()
+    const next = addCredit(fresh.credits, single.folder, { name: String(name).slice(0, 60), login }, change.added, {
+      made: change.kind === 'new',
+      date: new Date().toISOString().slice(0, 10),
+      pr: pr.number
+    })
+    const body = '# Who added what to each part. Written by the merge job; to change or remove\n' +
+      '# your credit name, report the part.\n' + stringify(next)
+    const args = ['-X', 'PUT', '-f', `message=Credit ${login} for ${single.folder} (#${pr.number})`,
+      '-f', `content=${Buffer.from(body).toString('base64')}`, '-f', 'branch=main']
+    if (fresh.sha) args.push('-f', `sha=${fresh.sha}`)
+    api(`repos/${REPO}/contents/credits.yml`, ...args)
+    console.log(`Credited ${login}: ${change.added.join(', ')}.`)
+  } catch (err) {
+    console.log(`Could not record the credit: ${err.message}`)
+  }
+}
+
+const canMerge = CONCLUSION === 'success' && single.ok && added && waiting <= MAX_OPEN && !held
 
 if (canMerge) {
   try {
     api(`repos/${REPO}/pulls/${pr.number}/merge`, '-X', 'PUT', '-f', 'merge_method=squash', '-f', `sha=${HEAD_SHA}`,
       '-f', `commit_title=Add part ${single.folder} (#${pr.number})`)
-    comment(`Your part **${single.folder}** passed every check and is now in the community catalogue. Thank you!`)
+    comment(
+      approvedBy && approvedBy !== pr.user.login
+        ? `Your change to **${single.folder}** was agreed and is now in the catalogue. Thank you!`
+        : `Your part **${single.folder}** passed every check and is now in the community catalogue. Thank you!`
+    )
     console.log(`Merged #${pr.number} (${single.folder}).`)
+    recordCredit()
     closeReplaced(single.folder)
     // Tidy up a branch Snakie made in this repo (the maintainer's own sends
     // branch here instead of a fork). Fork branches are the contributor's.
@@ -125,6 +208,13 @@ if (canMerge) {
 }
 
 const lines = []
+if (held) {
+  for (const why of change.held) lines.push(plain(why))
+  lines.push(
+    "Because projects rely on it, the part's author or a maintainer checks it first. They can agree in Snakie, " +
+      'or by approving this pull request; it merges as soon as they do.'
+  )
+}
 if (!single.ok) {
   lines.push(
     single.outside.length

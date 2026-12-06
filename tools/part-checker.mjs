@@ -1,4 +1,4 @@
-// GENERATED from kevinmcaleer/Snakie 0.93.61 by `npm run parts:checker`.
+// GENERATED from kevinmcaleer/Snakie 0.94.11 by `npm run parts:checker`.
 // Do not edit here: change src/shared/part-*.ts in Snakie and regenerate.
 const text = (v) => typeof v === "string" && v.trim() !== "";
 const positive = (v) => typeof v === "number" && Number.isFinite(v) && v > 0;
@@ -294,6 +294,24 @@ function checkCataloguePart(input) {
       });
     }
   }
+  for (const k of ["credits", "authors"]) {
+    if (k in p) {
+      add({
+        code: "credits-field",
+        file: "parts.yml",
+        message: `Remove "${k}" from parts.yml. Credit is added for you when your change is merged.`
+      });
+    }
+  }
+  if ("aliases" in p) {
+    const list = Array.isArray(p.aliases) ? p.aliases : null;
+    if (!list) add({ code: "alias", file: "parts.yml", message: "aliases should be a list of other ids, like [pi-zero-2-w]." });
+    for (const a of list ?? []) {
+      if (!PART_ID_PATTERN.test(String(a))) {
+        add({ code: "alias", file: "parts.yml", message: `The alias "${String(a)}" can only use lowercase letters, numbers and dashes.` });
+      }
+    }
+  }
   const c = partCompleteness(p);
   if (c.required.includes("name")) add({ code: "needs-name", file: "parts.yml", message: "Give the part a name." });
   if (c.required.includes("pins")) add({ code: "needs-pins", file: "parts.yml", message: "Add at least one pin." });
@@ -369,6 +387,35 @@ function singlePartChange(paths) {
     outside
   };
 }
+const WORKS_WITH_BOARDS = [
+  { id: "pico", label: "Pico" },
+  { id: "esp32", label: "ESP32" },
+  { id: "xiao", label: "XIAO" }
+];
+const CONNECTS = /* @__PURE__ */ new Set(["sensor", "input", "output", "motor driver", "breakout", "display"]);
+function voltageRange(text2) {
+  if (!text2) return null;
+  const m = /(\d+(?:\.\d+)?)\s*(?:V\s*)?(?:[-–]|to)\s*(\d+(?:\.\d+)?)\s*V|(\d+(?:\.\d+)?)\s*V/i.exec(text2);
+  if (!m) return null;
+  if (m[3]) {
+    const v = Number(m[3]);
+    return [v, v];
+  }
+  const lo = Number(m[1]);
+  const hi = Number(m[2]);
+  return lo <= hi ? [lo, hi] : [hi, lo];
+}
+function worksWith(part) {
+  const known = new Set(WORKS_WITH_BOARDS.map((b) => b.id));
+  if (part.worksWith?.length) return part.worksWith.map((s) => s.toLowerCase()).filter((s) => known.has(s));
+  if (part.mcu || !CONNECTS.has(String(part.family ?? "").toLowerCase())) return [];
+  const r = voltageRange(part.voltage);
+  if (!r) return [];
+  return r[0] <= 3.3 && r[1] >= 3 ? WORKS_WITH_BOARDS.map((b) => b.id) : [];
+}
+function worksWithLabel(id) {
+  return WORKS_WITH_BOARDS.find((b) => b.id === id)?.label ?? id;
+}
 function idList(parsed) {
   const list = Array.isArray(parsed) ? parsed : parsed && typeof parsed === "object" && Array.isArray(parsed.parts) ? parsed.parts : [];
   return new Set(list.map((x) => String(x).trim()).filter((x) => x !== ""));
@@ -376,35 +423,54 @@ function idList(parsed) {
 function tierOf(id, verified) {
   return verified.has(id) ? "verified" : "community";
 }
-const str = (v) => typeof v === "string" && v.trim() !== "" ? v.trim() : void 0;
+const str$1 = (v) => typeof v === "string" && v.trim() !== "" ? v.trim() : void 0;
 function catalogueIndexEntry(folder, part, files, verified) {
   const p = part && typeof part === "object" ? part : {};
   const c = partCompleteness(p);
   const entry = {
     id: folder,
-    name: str(p.name) ?? folder,
+    name: str$1(p.name) ?? folder,
     tier: tierOf(folder, verified),
     score: { done: c.done, total: c.total },
     files: [...files].sort()
   };
-  const description = str(p.description);
+  const description = str$1(p.description);
   if (description) entry.description = description;
-  const manufacturer = str(p.manufacturer);
+  const manufacturer = str$1(p.manufacturer);
   if (manufacturer) entry.manufacturer = manufacturer;
-  const family = str(p.family);
+  const family = str$1(p.family);
   if (family) entry.family = family;
   if (Array.isArray(p.tags)) {
     const tags = p.tags.map((t) => String(t).trim()).filter((t) => t !== "");
     if (tags.length) entry.tags = tags;
   }
-  const image = str(p.image);
+  const image = str$1(p.image);
   if (image && files.includes(image)) entry.image = image;
+  const version = str$1(p.version);
+  if (version) entry.version = version;
+  if (Array.isArray(p.aliases)) {
+    const aliases = p.aliases.map((t) => String(t).trim()).filter((t) => t !== "" && t !== folder);
+    if (aliases.length) entry.aliases = aliases;
+  }
+  const ww = worksWith({
+    family: str$1(p.family),
+    voltage: str$1(p.voltage),
+    mcu: str$1(p.mcu),
+    worksWith: Array.isArray(p.worksWith) ? p.worksWith.map(String) : void 0
+  });
+  if (ww.length) entry.worksWith = ww;
   return entry;
 }
-function buildCatalogueIndex(folders, verified, hidden, built) {
+function buildCatalogueIndex(folders, verified, hidden, built, extras = {}) {
   const parts = folders.filter((f) => !hidden.has(f.folder)).map((f) => {
     const entry = catalogueIndexEntry(f.folder, f.part, f.files, verified);
     if (f.hash) entry.hash = f.hash;
+    if (f.commit) entry.commit = f.commit;
+    if (f.updated) entry.updated = f.updated;
+    const credits = extras.credits?.[f.folder];
+    if (credits?.length) entry.credits = credits.map(({ name, login, made, what }) => ({ name, login, made, what }));
+    const used = extras.usage?.[f.folder];
+    if (typeof used === "number" && used >= 0) entry.usedIn = Math.floor(used);
     return entry;
   }).sort((a, b) => a.name.localeCompare(b.name, "en"));
   return { schema: 1, built, parts };
@@ -416,23 +482,249 @@ function partHashText(files) {
   return files.filter((f) => hashedFile(f.path)).map((f) => ({ path: f.path.split("\\").join("/"), sha256: f.sha256.toLowerCase() })).sort((a, b) => a.path < b.path ? -1 : a.path > b.path ? 1 : 0).map((f) => `${f.sha256}  ${f.path}
 `).join("");
 }
+const obj = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+const arr = (v) => Array.isArray(v) ? v : [];
+const same = (a, b) => stable(a) === stable(b);
+function stable(v) {
+  if (Array.isArray(v)) return `[${v.map(stable).join(",")}]`;
+  if (v && typeof v === "object") {
+    const o = v;
+    return `{${Object.keys(o).filter((k) => o[k] !== void 0).sort().map((k) => `${JSON.stringify(k)}:${stable(o[k])}`).join(",")}}`;
+  }
+  return JSON.stringify(v ?? null);
+}
+function pinsOf(part) {
+  const out = [];
+  const add = (p, where) => {
+    const pin = obj(p);
+    const name = String(pin.name ?? "").trim();
+    if (!name) return;
+    out.push({
+      name,
+      where,
+      wiring: stable({
+        number: pin.number,
+        gpio: pin.gpio,
+        type: pin.type,
+        capabilities: pin.capabilities,
+        signals: pin.signals,
+        buses: pin.buses
+      }),
+      all: stable(pin)
+    });
+  };
+  arr(part.headers).forEach((h, i) => arr(obj(h).pins).forEach((p) => add(p, `header ${i + 1}`)));
+  arr(part.connectors).forEach((c) => {
+    const con = obj(c);
+    arr(con.pins).forEach((p) => add(p, String(con.label ?? con.kind ?? "connector")));
+  });
+  return out;
+}
+function byName(pins) {
+  const m = /* @__PURE__ */ new Map();
+  for (const p of pins) m.set(p.name, [...m.get(p.name) ?? [], p]);
+  return m;
+}
+const isPhoto = (p) => /\.(png|jpe?g|webp|svg)$/i.test(p);
+const isModel = (p) => /\.(stl|glb)$/i.test(p);
+const isCode = (p) => /\.(py|mpy)$/i.test(p);
+function fileWhat(path, part) {
+  const rear = obj(part.rear);
+  if (isPhoto(path) && (path === rear.image || /^(rear|back)\./i.test(path))) return "back photo";
+  if (isPhoto(path)) return "photo";
+  if (isModel(path)) return "3D model";
+  if (isCode(path)) return "driver";
+  if (/^blocks\.ya?ml$/i.test(path)) return "blocks";
+  if (/\.md$/i.test(path)) return "how-to";
+  return null;
+}
+const DETAIL_KEYS = ["name", "description", "manufacturer", "family", "tags", "partNumber", "properties", "aliases", "worksWith"];
+const SIZE_KEYS = ["dimensions", "mass_g"];
+function classifyPartChange(before, after, beforeFiles, afterFiles) {
+  const added = /* @__PURE__ */ new Set();
+  const held = [];
+  const b = obj(before);
+  const a = obj(after);
+  if (before == null) {
+    added.add("the part");
+    return { kind: "new", added: [...added], held };
+  }
+  const oldPins = byName(pinsOf(b));
+  const newPins = byName(pinsOf(a));
+  for (const [name, olds] of oldPins) {
+    const news = newPins.get(name) ?? [];
+    if (news.length < olds.length) {
+      held.push(
+        news.length === 0 ? `It removes or renames the pin ${name}, and projects are wired to it.` : `It removes one of the ${name} pins.`
+      );
+      continue;
+    }
+    const left = [...news];
+    for (const o of olds) {
+      const i = left.findIndex((n) => n.wiring === o.wiring);
+      if (i >= 0) {
+        if (left[i].all !== o.all) added.add("pinout");
+        left.splice(i, 1);
+      } else {
+        held.push(`It changes what the ${name} pin is (its number, type or bus), which wiring relies on.`);
+        left.splice(0, 1);
+      }
+    }
+    if (left.length) added.add("pinout");
+  }
+  for (const name of newPins.keys()) if (!oldPins.has(name)) added.add("pinout");
+  const oldAddr = arr(b.i2cAddresses).map(String);
+  const newAddr = new Set(arr(a.i2cAddresses).map(String));
+  if (oldAddr.some((x) => !newAddr.has(x))) held.push("It changes the part's I2C address, which code relies on.");
+  else if (newAddr.size > oldAddr.length) added.add("details");
+  if (b.library !== void 0 && !same(b.library, a.library)) held.push("It changes the part's code library.");
+  else if (b.library === void 0 && a.library !== void 0) added.add("driver");
+  const oldDrivers = arr(b.drivers).map(stable);
+  const newDrivers = new Set(arr(a.drivers).map(stable));
+  if (oldDrivers.some((d) => !newDrivers.has(d))) held.push("It changes the driver installed on the board.");
+  else if (newDrivers.size > oldDrivers.length) added.add("driver");
+  if (b.voltage !== void 0 && !same(b.voltage, a.voltage)) held.push("It changes the part's voltage, which keeps boards safe.");
+  else if (b.voltage === void 0 && a.voltage !== void 0) added.add("details");
+  if (b.footprint !== void 0 && !same(b.footprint, a.footprint)) held.push("It changes which carriers the board plugs into.");
+  if (DETAIL_KEYS.some((k) => !same(b[k], a[k]))) added.add("details");
+  if (SIZE_KEYS.some((k) => !same(b[k], a[k]))) added.add("size and weight");
+  if (!same(b.rear, a.rear) && a.rear !== void 0) added.add("back photo");
+  if (!same(b.mesh, a.mesh) && a.mesh !== void 0) added.add("3D model");
+  const oldF = new Map(beforeFiles.map((f) => [f.path, f.sha]));
+  const newF = new Map(afterFiles.map((f) => [f.path, f.sha]));
+  for (const [path, sha] of newF) {
+    if (/^parts\.ya?ml$/i.test(path) || oldF.get(path) === sha) continue;
+    const what = fileWhat(path, a);
+    if (oldF.has(path) && (what === "driver" || what === "blocks")) {
+      held.push(what === "driver" ? `It changes the driver file ${path}.` : "It changes the blocks people build programs from.");
+    } else if (what) added.add(what);
+  }
+  for (const path of oldF.keys()) {
+    if (newF.has(path)) continue;
+    const what = fileWhat(path, b);
+    if (what === "driver" || what === "blocks") held.push(`It removes ${path}.`);
+  }
+  const kind = held.length ? "changing" : added.size || !same(b, a) ? "additive" : "none";
+  if (kind === "additive" && added.size === 0) added.add("details");
+  return { kind, added: [...added], held: [...new Set(held)] };
+}
+const CATALOGUE_MAINTAINERS = ["kevinmcaleer"];
+const str = (v) => typeof v === "string" && v.trim() ? v.trim() : void 0;
+function readCredits(parsed) {
+  const out = {};
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return out;
+  for (const [id, list] of Object.entries(parsed)) {
+    if (!Array.isArray(list)) continue;
+    const credits = [];
+    for (const c of list) {
+      if (!c || typeof c !== "object") continue;
+      const r = c;
+      const name = str(r.name) ?? str(r.login);
+      if (!name) continue;
+      const credit = {
+        name,
+        what: Array.isArray(r.what) ? r.what.map((w) => String(w).trim()).filter(Boolean) : []
+      };
+      const login = str(r.login);
+      if (login) credit.login = login;
+      if (r.made === true) credit.made = true;
+      const date = str(r.date) ?? (r.date instanceof Date ? r.date.toISOString().slice(0, 10) : void 0);
+      if (date) credit.date = date;
+      if (typeof r.pr === "number") credit.pr = r.pr;
+      credits.push(credit);
+    }
+    if (credits.length) out[id] = credits;
+  }
+  return out;
+}
+function authorsOf(credits) {
+  return [...new Set((credits ?? []).filter((c) => c.made && c.login).map((c) => c.login.toLowerCase()))];
+}
+function canApproveChange(login, credits) {
+  const l = login.toLowerCase();
+  return CATALOGUE_MAINTAINERS.includes(l) || authorsOf(credits).includes(l);
+}
+function addCredit(file, id, who, what, opts) {
+  const list = [...file[id] ?? []];
+  const i = list.findIndex((c) => c.login?.toLowerCase() === who.login.toLowerCase());
+  const words = what.filter((w) => w !== "the part" || opts.made);
+  if (i >= 0) {
+    const c = list[i];
+    list[i] = {
+      ...c,
+      made: c.made || opts.made || void 0,
+      what: [.../* @__PURE__ */ new Set([...c.what, ...words])],
+      date: opts.date
+    };
+    if (!list[i].made) delete list[i].made;
+  } else {
+    const c = { name: who.name, login: who.login, what: words, date: opts.date };
+    if (opts.made) c.made = true;
+    if (opts.pr) c.pr = opts.pr;
+    list.push(c);
+  }
+  return { ...file, [id]: list };
+}
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+function creditLine(credits, max = 3) {
+  const parts = [];
+  for (const c of credits ?? []) {
+    const what = c.made ? "made" : c.what.filter((w) => w !== "the part").slice(0, 2).join(" and ");
+    if (!what) continue;
+    parts.push(c.made ? `Made by ${c.name}` : `${cap(what)} by ${c.name}`);
+  }
+  return { text: parts.slice(0, max).join(" · "), more: Math.max(0, parts.length - max) };
+}
+function aliasClashes(parts) {
+  const ids = new Set(parts.map((p) => p.id));
+  const owner = /* @__PURE__ */ new Map();
+  const out = [];
+  for (const p of parts) {
+    const aliases = Array.isArray(p.aliases) ? p.aliases.map((a) => String(a).trim()).filter(Boolean) : [];
+    for (const a of aliases) {
+      if (a === p.id) continue;
+      if (ids.has(a)) out.push(`${p.id}: the alias ${a} is already another part's id.`);
+      else if (owner.has(a) && owner.get(a) !== p.id) out.push(`${p.id}: the alias ${a} is already used by ${owner.get(a)}.`);
+      else owner.set(a, p.id);
+    }
+  }
+  return out;
+}
+function resolvePartAlias(id, parts) {
+  if (parts.some((p) => p.id === id)) return id;
+  return parts.find((p) => p.aliases?.includes(id))?.id ?? null;
+}
 export {
   ALLOWED_CODE_HOSTS,
   CATALOGUE_LIMITS,
+  CATALOGUE_MAINTAINERS,
   COMPLETENESS_ITEM_IDS,
   PART_ID_PATTERN,
+  WORKS_WITH_BOARDS,
+  addCredit,
+  aliasClashes,
   allowedCodeUrl,
+  authorsOf,
   buildCatalogueIndex,
+  canApproveChange,
   catalogueIndexEntry,
   checkCataloguePart,
+  classifyPartChange,
   completenessSummary,
+  creditLine,
   hashedFile,
   idList,
   isPlaceholderPinName,
   partCompleteness,
   partHashText,
+  readCredits,
+  resolvePartAlias,
   singlePartChange,
   sniffImage,
+  stable,
   svgProblem,
-  tierOf
+  tierOf,
+  voltageRange,
+  worksWith,
+  worksWithLabel
 };

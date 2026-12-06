@@ -1,6 +1,8 @@
 # Open Duck Mini v2 part, built with the build-part-from-image skill.
 id: battery-18650
 name: 18650 Li-ion Cell
+aliases:
+  - "18650"
 description: Single 18650 lithium-ion cell, 3.6 V nominal (4.2 V full). Shown as the Molicel INR18650-P30B
   (3000 mAh, 30 A) from the Open Duck Mini BOM. Two in series make a 2S 7.4 V pack.
 manufacturer: Molicel

@@ -28,6 +28,8 @@ parts/<id>/
   blocks.yml       blocks the part adds, if any
   model.stl        3D model (STL or GLB), if any
   driver.py        a bundled MicroPython driver, if any
+credits.yml        who added what to each part (written by the merge job)
+usage.json         how many published projects use each part (written by a nightly job, when there is one)
 verified.yml       ids of verified parts
 photo-credits.yml  maker photos used with permission (not CC BY)
 hidden.yml         ids taken out of the listings after reports
@@ -43,6 +45,8 @@ Every pull request is checked by **Check part**, which runs with a read-only tok
 - the part passes every check,
 - its author has at most 3 parts waiting.
 
+**Adding to a part goes live; changing what people rely on waits.** A new photo, 3D model, how-to, pin or description is merged as soon as it passes the checks. Changing an existing pin's name, number or bus, the I2C address, the voltage or the driver waits until the part's author or a maintainer agrees, because projects are already wired to it; they can agree in Snakie or by approving the pull request.
+
 Anything else waits for a person: its check still goes green when its parts pass, and the merge job leaves a note saying it is waiting for a maintainer. The checks:
 
 - `parts.yml` has a name and at least one pin, and its `id` matches the folder name
@@ -53,6 +57,14 @@ Anything else waits for a person: its check still goes green when its parts pass
 - drivers come only over https from GitHub, GitLab, Codeberg, micropython.org or PyPI, or from a `.py` file in the folder, and never overwrite `main.py`, `boot.py` or `code.py` on the board
 
 The rules live in Snakie (`src/shared/part-catalogue-check.ts`) so Snakie can run the same checks before you publish. `tools/part-checker.mjs` is generated from there with `npm run parts:checker`.
+
+## Credit
+
+When your change is merged, the merge job adds you to `credits.yml` with what you added ("3D model by Priya"), and Snakie and kevsrobots.com show it on the part page. Whoever made a part is its author. To change or remove your credit name, report the part.
+
+## Old names
+
+A part can list other ids it has been known by under `aliases:` (BetterCAD's `pi-zero-2-w` for `raspberry-pi-zero-2w`), so files and projects that use the old name still find it. An alias can't be another part's id or alias. See [CONTRACT.md](CONTRACT.md) for how the tools read the catalogue.
 
 ## Reporting a part
 
