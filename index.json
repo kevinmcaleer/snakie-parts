@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-05T16:39:42.245Z",
+ "built": "2026-12-06T08:31:28.477Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -30,8 +30,8 @@
     "18650"
    ],
    "hash": "ae31bd35d4b8e89707d8618bf8e90283cc91922386f8fdf8b0e07230d9008e26",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "commit": "c047e862e7627e7bf7e7b6ac1c45723ced94128b",
+   "updated": "2026-12-05",
    "credits": [
     {
      "name": "Kev",
@@ -1571,8 +1571,8 @@
    "image": "image.png",
    "version": "0.3.1",
    "hash": "fc597275ac3e83d2557757a61862b3a2290cd3fb34fac3dda27d9c81667e8b87",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "commit": "c047e862e7627e7bf7e7b6ac1c45723ced94128b",
+   "updated": "2026-12-05",
    "credits": [
     {
      "name": "Kev",
@@ -2635,8 +2635,8 @@
     "n20"
    ],
    "hash": "0580f4236824223b3b6941d856d1c15a6d5d2a856af4829e286c318e7afe0d53",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "commit": "c047e862e7627e7bf7e7b6ac1c45723ced94128b",
+   "updated": "2026-12-05",
    "credits": [
     {
      "name": "Kev",
@@ -3083,8 +3083,8 @@
     "pi-zero-2-w"
    ],
    "hash": "e97c968973e5b1df8715637843a42340fec3c8978b665f25273489839ad2e199",
-   "commit": "462cd5f4663862f96d5b6dfe5c8598da92ea543d",
-   "updated": "2026-12-03",
+   "commit": "c047e862e7627e7bf7e7b6ac1c45723ced94128b",
+   "updated": "2026-12-05",
    "credits": [
     {
      "name": "Kev",
