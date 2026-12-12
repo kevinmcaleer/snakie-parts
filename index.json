@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-06T08:31:28.477Z",
+ "built": "2026-12-12T20:44:44.198Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -1180,7 +1180,8 @@
     "help.md",
     "image.png",
     "model.stl",
-    "parts.yml"
+    "parts.yml",
+    "sts_servo.py"
    ],
    "description": "Serial bus servo with a 360° magnetic encoder, position/speed/load feedback and ID-addressed half-duplex TTL control. Two daisy-chain ports. The Open Duck Mini uses 14 of the 7.4 V version.",
    "manufacturer": "Feetech",
@@ -1193,10 +1194,10 @@
     "serial"
    ],
    "image": "image.png",
-   "version": "0.1.0",
-   "hash": "8f33a77ae437e148a6429c047a7d2a455ef41525b95ce1d292b040a5ccef461f",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "version": "0.2.0",
+   "hash": "b152eaf42297125593c70bb264c8eb7bea38dcf801b4e38b09934015631135d5",
+   "commit": "717c45325a8cf013d1fc37d4911740409185a839",
+   "updated": "2026-12-12",
    "credits": [
     {
      "name": "Kev",
@@ -3392,9 +3393,9 @@
    ],
    "image": "image.png",
    "version": "0.1.0",
-   "hash": "bfdaa4a08fa48dc7d7d704f9323d1b75641197c5309eb8b917fd382581dae12d",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "hash": "5fdbaf0e70207d132bb9f84c82c365982b646824315d07ca211aedd42ac5f9c9",
+   "commit": "717c45325a8cf013d1fc37d4911740409185a839",
+   "updated": "2026-12-12",
    "credits": [
     {
      "name": "Kev",
