@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-12T20:44:44.198Z",
+ "built": "2026-12-21T23:02:27.528Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -565,17 +565,18 @@
    "manufacturer": "Arduino",
    "family": "Microcontroller",
    "image": "image.jpg",
-   "version": "0.1.17",
-   "hash": "fd56b955c5e8620d6dc0645c96ce2b61b58235bdaa4ff7d1698821b29f9c71b7",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "version": "0.1.18",
+   "hash": "7153d5d89bb1576062821b9c0de68ba800f308031d244971970ee9b3a9482b18",
+   "commit": "08270d6b92668e538e1b80a6d1b28fa4aaed9d20",
+   "updated": "2026-12-21",
    "credits": [
     {
      "name": "Kev",
      "login": "kevinmcaleer",
      "made": true,
      "what": [
-      "the part"
+      "the part",
+      "details"
      ]
     }
    ]
