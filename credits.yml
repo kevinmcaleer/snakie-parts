@@ -426,6 +426,7 @@ motor2040:
     what:
       - the part
       - photo
+      - back photo
     login: kevinmcaleer
     made: true
     date: 2026-12-23
