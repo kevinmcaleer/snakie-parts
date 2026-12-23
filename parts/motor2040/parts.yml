@@ -80,3 +80,5 @@ library:
   docs: https://github.com/pimoroni/pimoroni-pico/tree/main/micropython/examples/motor2040
 help: help.md
 image: image.png
+rear:
+  image: rear.png
