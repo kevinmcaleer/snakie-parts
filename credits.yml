@@ -425,9 +425,10 @@ motor2040:
   - name: Kev
     what:
       - the part
+      - photo
     login: kevinmcaleer
     made: true
-    date: 2026-12-02
+    date: 2026-12-23
 mx1508:
   - name: Kev
     what:
