@@ -6,7 +6,7 @@ family: Breakout
 package: THT
 pinSpacing: 2.54
 voltage: 3.3V
-version: 0.1.4
+version: 0.1.5
 pcbColor: "#0f5a2e"
 aspect: 0.5
 dimensions:
@@ -30,7 +30,6 @@ headers:
         y: 0.8645299915270546
       - name: SCL
         type: io
-        gpio: 2
         capabilities:
           - digital
           - i2c
@@ -41,7 +40,6 @@ headers:
         y: 0.8645299915270546
       - name: SDA
         type: io
-        gpio: 3
         capabilities:
           - digital
           - i2c
@@ -52,7 +50,6 @@ headers:
         y: 0.8645299915270546
       - name: GPIO
         type: io
-        gpio: 4
         capabilities:
           - digital
         shape: header
@@ -60,7 +57,6 @@ headers:
         y: 0.8645299915270546
       - name: XSHUT
         type: io
-        gpio: 5
         capabilities:
           - digital
         shape: header
