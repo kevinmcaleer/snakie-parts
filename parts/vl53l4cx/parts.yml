@@ -6,7 +6,7 @@ family: Breakout
 package: THT
 pinSpacing: 2.54
 voltage: 3.3V
-version: 0.1.4
+version: 0.1.6
 pcbColor: "#0f5a2e"
 aspect: 0.5
 dimensions:
@@ -140,7 +140,14 @@ rear:
 electrical:
   model: consumer
 i2cAddresses:
-  - 82
+  - 41
+library:
+  module: vl53l4cx
+drivers:
+  - source: vl53l4cx.py
+    target: lib/vl53l4cx.py
+    label: VL53L4CX distance driver
+help: help.md
 layerVisibility:
   pcb: false
   image: true
