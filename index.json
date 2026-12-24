@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-23T10:31:59.450Z",
+ "built": "2026-12-24T14:50:12.623Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -3364,6 +3364,42 @@
    "credits": [
     {
      "name": "Kev",
+     "login": "kevinmcaleer",
+     "made": true,
+     "what": [
+      "the part"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vl53l4cx",
+   "name": "VL53L4CX",
+   "tier": "community",
+   "score": {
+    "done": 5,
+    "total": 9
+   },
+   "files": [
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "Measures Time of Flight Distance",
+   "manufacturer": "Adafruit",
+   "family": "Breakout",
+   "image": "image.png",
+   "version": "0.1.0",
+   "worksWith": [
+    "pico",
+    "esp32",
+    "xiao"
+   ],
+   "hash": "df81dbbbd4ed278cdd00a3e17a6f3928bc52d186af2193d14dd6b95f1e78989a",
+   "commit": "2b1ed5b90568046964fbfb8cb67ccd5b64011c0c",
+   "updated": "2026-12-24",
+   "credits": [
+    {
+     "name": "Kevin McAleer",
      "login": "kevinmcaleer",
      "made": true,
      "what": [
