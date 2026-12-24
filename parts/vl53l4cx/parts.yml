@@ -6,7 +6,7 @@ family: Breakout
 package: THT
 pinSpacing: 2.54
 voltage: 3.3V
-version: 0.1.1
+version: 0.1.2
 pcbColor: "#0f5a2e"
 aspect: 0.5
 dimensions:
@@ -114,9 +114,17 @@ imageLayer:
   y: 0
   w: 1
   h: 1.005594135802469
+rear:
+  image: rear.png
+  imageLayer:
+    x: -0.010374937149257524
+    y: 0.0008796056298923105
+    w: 1.006250209900112
+    h: 1.001662442985674
 layerVisibility:
   pcb: false
   image: true
   holes: true
   pins: true
   components: true
+  mounts: true
