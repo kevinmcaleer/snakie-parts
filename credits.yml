@@ -607,9 +607,11 @@ waveshare-bus-servo-adapter:
     date: 2026-12-02
 vl53l4cx:
   - name: Kevin McAleer
-    login: kevinmcaleer
     what:
       - the part
-    date: 2026-12-24
+      - pinout
+      - size and weight
+    login: kevinmcaleer
     made: true
+    date: 2026-12-24
     pr: 23
