@@ -6,12 +6,12 @@ family: Breakout
 package: THT
 pinSpacing: 2.54
 voltage: 3.3V
-version: 0.1.0
+version: 0.1.1
 pcbColor: "#0f5a2e"
 aspect: 0.5
 dimensions:
-  width: 2.6
-  height: 1.8
+  width: 25.4
+  height: 17.78
 headers:
   - edge: left
     pins:
@@ -63,6 +63,51 @@ headers:
         shape: header
         x: 0.7492358659920872
         y: 0.8645299915270546
+connectors:
+  - z: 0
+    kind: qwiic
+    x: 0.9038953653971354
+    y: 0.4943336850120909
+    rotation: 270
+    pins:
+      - name: GND
+        type: gnd
+      - name: 3V3
+        type: pwr
+      - name: SDA
+        type: io
+        capabilities:
+          - i2c
+        signals:
+          i2c: SDA
+      - name: SCL
+        type: io
+        capabilities:
+          - i2c
+        signals:
+          i2c: SCL
+  - z: 1
+    kind: qwiic
+    x: 0.09653361002604166
+    y: 0.5046126592726935
+    rotation: 90
+    pins:
+      - name: GND
+        type: gnd
+      - name: 3V3
+        type: pwr
+      - name: SDA
+        type: io
+        capabilities:
+          - i2c
+        signals:
+          i2c: SDA
+      - name: SCL
+        type: io
+        capabilities:
+          - i2c
+        signals:
+          i2c: SCL
 image: image.png
 imageLayer:
   x: 0
@@ -75,4 +120,3 @@ layerVisibility:
   holes: true
   pins: true
   components: true
-  mounts: true
