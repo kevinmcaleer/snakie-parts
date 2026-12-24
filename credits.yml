@@ -605,3 +605,11 @@ waveshare-bus-servo-adapter:
     login: kevinmcaleer
     made: true
     date: 2026-12-02
+vl53l4cx:
+  - name: Kevin McAleer
+    login: kevinmcaleer
+    what:
+      - the part
+    date: 2026-12-24
+    made: true
+    pr: 23
