@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-24T18:24:22.464Z",
+ "built": "2026-12-24T18:24:43.913Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -3445,9 +3445,9 @@
     "sts3215"
    ],
    "image": "image.png",
-   "version": "0.1.1",
-   "hash": "4976d44c79ec49eb4abfce1822620fe4542e79d28123d8192811ea5864ca044a",
-   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "version": "0.1.2",
+   "hash": "de3fa85e789076877068dd7540b6abbc78553cf8c77c409c6a3892e168d24a76",
+   "commit": "bc07ce3ab629d339db60d109e629dd6202e5f193",
    "updated": "2026-12-24",
    "credits": [
     {
