@@ -6,12 +6,15 @@ family: Breakout
 package: THT
 pinSpacing: 2.54
 voltage: 3.3V
-version: 0.1.2
+version: 0.1.4
 pcbColor: "#0f5a2e"
 aspect: 0.5
 dimensions:
   width: 25.4
   height: 17.78
+shape:
+  kind: rect
+  cornerRadiusMm: 2.4
 headers:
   - edge: left
     pins:
@@ -63,6 +66,19 @@ headers:
         shape: header
         x: 0.7492358659920872
         y: 0.8645299915270546
+mountingHoles:
+  - x: 0.09685722494478635
+    y: 0.13627184605976786
+    diameter: 1.1
+  - x: 0.9011558292742133
+    y: 0.13627184605976786
+    diameter: 1.1
+  - x: 0.09685722494478635
+    y: 0.8588037405154452
+    diameter: 1.1
+  - x: 0.9011558292742133
+    y: 0.8588037405154452
+    diameter: 1.1
 connectors:
   - z: 0
     kind: qwiic
@@ -121,6 +137,10 @@ rear:
     y: 0.0008796056298923105
     w: 1.006250209900112
     h: 1.001662442985674
+electrical:
+  model: consumer
+i2cAddresses:
+  - 82
 layerVisibility:
   pcb: false
   image: true
