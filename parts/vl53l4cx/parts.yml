@@ -1,0 +1,78 @@
+id: vl53l4cx
+name: VL53L4CX
+description: Measures Time of Flight Distance
+manufacturer: Adafruit
+family: Breakout
+package: THT
+pinSpacing: 2.54
+voltage: 3.3V
+version: 0.1.0
+pcbColor: "#0f5a2e"
+aspect: 0.5
+dimensions:
+  width: 2.6
+  height: 1.8
+headers:
+  - edge: left
+    pins:
+      - name: VIN
+        type: pwr
+        shape: header
+        x: 0.24615791392502984
+        y: 0.8645299915270546
+      - name: GND
+        type: gnd
+        shape: header
+        x: 0.3477414201913059
+        y: 0.8645299915270546
+      - name: SCL
+        type: io
+        gpio: 2
+        capabilities:
+          - digital
+          - i2c
+        signals:
+          i2c: SCL
+        shape: header
+        x: 0.4489712277271132
+        y: 0.8645299915270546
+      - name: SDA
+        type: io
+        gpio: 3
+        capabilities:
+          - digital
+          - i2c
+        signals:
+          i2c: SDA
+        shape: header
+        x: 0.5516158810474256
+        y: 0.8645299915270546
+      - name: GPIO
+        type: io
+        gpio: 4
+        capabilities:
+          - digital
+        shape: header
+        x: 0.6469299577889622
+        y: 0.8645299915270546
+      - name: XSHUT
+        type: io
+        gpio: 5
+        capabilities:
+          - digital
+        shape: header
+        x: 0.7492358659920872
+        y: 0.8645299915270546
+image: image.png
+imageLayer:
+  x: 0
+  y: 0
+  w: 1
+  h: 1.005594135802469
+layerVisibility:
+  pcb: false
+  image: true
+  holes: true
+  pins: true
+  components: true
+  mounts: true
