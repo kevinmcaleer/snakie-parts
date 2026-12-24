@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-24T18:23:34.123Z",
+ "built": "2026-12-24T18:24:03.556Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -3286,10 +3286,10 @@
     "motor"
    ],
    "image": "image.png",
-   "version": "0.1.7",
-   "hash": "f0201420d155878b51bc351cb0f7a77190e016dbfe2cecfbd69ce663ae6cc2fe",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "version": "0.1.8",
+   "hash": "2dab837bdcf51bddf260df52dd8ad8c0737c45bc7b2feb9d3986d0dba5d005c9",
+   "commit": "549c009d287a4ee545fac037f6e6c8fd13a45cfc",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
