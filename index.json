@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-24T18:24:03.556Z",
+ "built": "2026-12-24T18:24:22.464Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -1195,10 +1195,10 @@
     "serial"
    ],
    "image": "image.png",
-   "version": "0.2.0",
-   "hash": "b152eaf42297125593c70bb264c8eb7bea38dcf801b4e38b09934015631135d5",
-   "commit": "717c45325a8cf013d1fc37d4911740409185a839",
-   "updated": "2026-12-12",
+   "version": "0.2.2",
+   "hash": "1105e2b38c0163a8fd59472eff5d3bdc129f2dba8818773da3dc33698a3cb946",
+   "commit": "cf01f7b3f0b1374498b5df9bdc04b917335b21f9",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
