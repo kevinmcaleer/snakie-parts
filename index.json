@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-24T14:50:12.623Z",
+ "built": "2026-12-24T15:25:21.485Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -3388,14 +3388,14 @@
    "manufacturer": "Adafruit",
    "family": "Breakout",
    "image": "image.png",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "df81dbbbd4ed278cdd00a3e17a6f3928bc52d186af2193d14dd6b95f1e78989a",
-   "commit": "2b1ed5b90568046964fbfb8cb67ccd5b64011c0c",
+   "hash": "a362840da470dc7ccf8e2e2d6e103a379f8dc6556b059dbc870777e69372a038",
+   "commit": "edb7498ad29232ea7d7c3df0343a7439b08b3c95",
    "updated": "2026-12-24",
    "credits": [
     {
@@ -3403,7 +3403,9 @@
      "login": "kevinmcaleer",
      "made": true,
      "what": [
-      "the part"
+      "the part",
+      "pinout",
+      "size and weight"
      ]
     }
    ]
