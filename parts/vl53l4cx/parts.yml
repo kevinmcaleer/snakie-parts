@@ -6,7 +6,7 @@ family: Breakout
 package: THT
 pinSpacing: 2.54
 voltage: 3.3V
-version: 0.1.4
+version: 0.1.5
 pcbColor: "#0f5a2e"
 aspect: 0.5
 dimensions:
@@ -141,10 +141,13 @@ electrical:
   model: consumer
 i2cAddresses:
   - 82
+drivers:
+  - source: module:vl53l0x
+    target: lib/vl53l0x.py
+    label: VL53L0X ToF driver
 layerVisibility:
   pcb: false
   image: true
   holes: true
   pins: true
   components: true
-  mounts: true
