@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-24T15:43:04.447Z",
+ "built": "2026-12-24T17:23:23.549Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -855,15 +855,15 @@
     "magnetometer"
    ],
    "image": "image.png",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "bc8751fbd1a6d0d5bdec174550ecf4cd8a98278fc4d6a187d667aa54208b3c03",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "hash": "0110820e5ccc4e22bc3c37e66a5079d109c2558ffacb5cdd208bb74b6d1d4f8f",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
@@ -1343,8 +1343,8 @@
    "name": "Grove Buzzer",
    "tier": "verified",
    "score": {
-    "done": 4,
-    "total": 8
+    "done": 5,
+    "total": 9
    },
    "files": [
     "parts.yml"
@@ -1360,15 +1360,15 @@
     "sound",
     "pwm"
    ],
-   "version": "0.1.0",
+   "version": "0.1.1",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "33c5a07e2485b6887a1e9ce7e46477eda366ebfea0151174257dd0489f3b9035",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "hash": "9372cac1cd48e2f4c2e9491570bb1d219ef68ac7f153c88884cb3eb00519d390",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
@@ -2584,26 +2584,27 @@
    "name": "MX1508",
    "tier": "verified",
    "score": {
-    "done": 5,
-    "total": 8
+    "done": 6,
+    "total": 9
    },
    "files": [
     "help.md",
     "image.jpg",
     "model.stl",
+    "mx1508.py",
     "parts.yml"
    ],
    "family": "Breakout",
    "image": "image.jpg",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "1db6df77cb82078de383a59ee4f163db64d5f8cf88425fb458769d54b5c0cca0",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "hash": "c442a9d7b653c3108a5df815dbabcd91ea99695ff30d096965e98d278af4ac17",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
@@ -2655,12 +2656,14 @@
    "name": "PCA9685",
    "tier": "verified",
    "score": {
-    "done": 5,
-    "total": 8
+    "done": 7,
+    "total": 9
    },
    "files": [
+    "help.md",
     "image.png",
-    "parts.yml"
+    "parts.yml",
+    "pca9685.py"
    ],
    "description": "Servo and LED Driver board",
    "manufacturer": "Generic",
@@ -2671,15 +2674,15 @@
     "servo"
    ],
    "image": "image.png",
-   "version": "0.1.10",
+   "version": "0.1.11",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "0da45294bf6f916f759caad80ca8516fb53fce9d187a7a747feb0aefb78693db",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "hash": "502a4a878b32e5311a9425dbbee44c83506ec1567666d5ccd71b39df079813aa",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
@@ -3108,8 +3111,8 @@
    "name": "RCWL-1601 Ultrasonic",
    "tier": "verified",
    "score": {
-    "done": 6,
-    "total": 8
+    "done": 7,
+    "total": 9
    },
    "files": [
     "help.md",
@@ -3125,15 +3128,15 @@
     "hc-sr04-compatible"
    ],
    "image": "image.png",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "81411c0c34b911cf4f34a37565b7d103f2a006474edc0140d7a3bbe439f843aa",
-   "commit": "d94a112b483c4fb464ff0cc15f462c855381a54c",
-   "updated": "2026-12-02",
+   "hash": "7045566e1f18519382765a1b32f3cf022880b9a4703aa468004df66494f4644e",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
@@ -3377,26 +3380,28 @@
    "name": "VL53L4CX",
    "tier": "community",
    "score": {
-    "done": 6,
+    "done": 8,
     "total": 9
    },
    "files": [
+    "help.md",
     "image.png",
     "parts.yml",
-    "rear.png"
+    "rear.png",
+    "vl53l4cx.py"
    ],
    "description": "Measures Time of Flight Distance",
    "manufacturer": "Adafruit",
    "family": "Breakout",
    "image": "image.png",
-   "version": "0.1.4",
+   "version": "0.1.6",
    "worksWith": [
     "pico",
     "esp32",
     "xiao"
    ],
-   "hash": "15e40415c7baf61969756a2afeade259a2e5d5acecd736e5820c95c2ff7e2882",
-   "commit": "d730efe028455951cf185c055a841c8b88bdc148",
+   "hash": "4f46ca7e99e5092b3230ee8396e61534848b67d1ed3f6bf7af6dddfaabf2259b",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
    "updated": "2026-12-24",
    "credits": [
     {
@@ -3418,14 +3423,15 @@
    "name": "Waveshare Bus Servo Adapter (A)",
    "tier": "verified",
    "score": {
-    "done": 7,
+    "done": 8,
     "total": 9
    },
    "files": [
     "help.md",
     "image.png",
     "model.stl",
-    "parts.yml"
+    "parts.yml",
+    "sts_servo.py"
    ],
    "description": "Drives Feetech/Waveshare serial bus servos (STS/SCS) from a USB-C port or a 3.3/5 V UART. Jumpers pick A (UART) or B (USB). Two servo ports, servo power from the DC jack or DC+/DC- terminal.",
    "manufacturer": "Waveshare",
@@ -3439,10 +3445,10 @@
     "sts3215"
    ],
    "image": "image.png",
-   "version": "0.1.0",
-   "hash": "5fdbaf0e70207d132bb9f84c82c365982b646824315d07ca211aedd42ac5f9c9",
-   "commit": "717c45325a8cf013d1fc37d4911740409185a839",
-   "updated": "2026-12-12",
+   "version": "0.1.1",
+   "hash": "4976d44c79ec49eb4abfce1822620fe4542e79d28123d8192811ea5864ca044a",
+   "commit": "5fe4a19ceef2f53e64b96a97fb3410e6a18f5c1d",
+   "updated": "2026-12-24",
    "credits": [
     {
      "name": "Kev",
