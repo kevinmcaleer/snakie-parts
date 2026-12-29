@@ -36,6 +36,10 @@ bno055:
   credit: "Photo © Adafruit"
   permission: "Used with permission from Adafruit (granted to Kev McAleer, 2026-12)"
   files: [image.png]
+mighty-fx:
+  credit: "Photo © Pimoroni"
+  permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
 pimoroni-pico-lipo-2:
   credit: "Photo © Pimoroni"
   permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
@@ -45,6 +49,10 @@ pimoroni-pico-lipo-2-xl-w:
   permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
   files: [image.png]
 servo2040:
+  credit: "Photo © Pimoroni"
+  permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
+  files: [image.png]
+tiny-fx:
   credit: "Photo © Pimoroni"
   permission: "Used with permission from Pimoroni (granted to Kev McAleer, 2026-12)"
   files: [image.png]
