@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-29T13:44:06.143Z",
+ "built": "2026-12-29T14:20:09.307Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -2722,6 +2722,38 @@
    ]
   },
   {
+   "id": "mighty-fx",
+   "name": "Pimoroni Mighty FX",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2350B light, sound, screen and motion controller: seven RGB LED outputs, two SP/CE ports, two strip or servo ports, a 3.2W speaker amp and Wi-Fi",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2350",
+    "led",
+    "neopixel",
+    "servo",
+    "display",
+    "audio",
+    "wifi",
+    "pimoroni"
+   ],
+   "image": "image.png",
+   "version": "0.1.0",
+   "hash": "eccaf43c47e209414a4487e7d184c18399bf0f8d4ba178776c2b442c0b60fc47",
+   "commit": "b273800bdb039e9d6ce109a04c5ade2bc46c2498",
+   "updated": "2026-12-29"
+  },
+  {
    "id": "motor2040",
    "name": "Pimoroni Motor 2040",
    "tier": "verified",
@@ -2908,6 +2940,35 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tiny-fx",
+   "name": "Pimoroni Tiny FX",
+   "tier": "verified",
+   "score": {
+    "done": 6,
+    "total": 8
+   },
+   "files": [
+    "help.md",
+    "image.png",
+    "parts.yml"
+   ],
+   "description": "RP2040 light and sound controller: six mono LED outputs, an RGB output, a 3W speaker amp, a sensor port and Qw/ST",
+   "manufacturer": "Pimoroni",
+   "family": "Microcontroller",
+   "tags": [
+    "rp2040",
+    "led",
+    "audio",
+    "model",
+    "pimoroni"
+   ],
+   "image": "image.png",
+   "version": "0.1.0",
+   "hash": "3be61a3588d6fa3e298b73cd916ccfa484f64ae2563981eaa9c445b15519893c",
+   "commit": "b273800bdb039e9d6ce109a04c5ade2bc46c2498",
+   "updated": "2026-12-29"
   },
   {
    "id": "potentiometer",
