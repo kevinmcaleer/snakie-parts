@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built": "2026-12-29T14:20:09.307Z",
+ "built": "2026-12-30T00:19:58.851Z",
  "parts": [
   {
    "id": "battery-18650",
@@ -2748,9 +2748,9 @@
     "pimoroni"
    ],
    "image": "image.png",
-   "version": "0.1.0",
-   "hash": "eccaf43c47e209414a4487e7d184c18399bf0f8d4ba178776c2b442c0b60fc47",
-   "commit": "b273800bdb039e9d6ce109a04c5ade2bc46c2498",
+   "version": "0.1.1",
+   "hash": "de5d9e7d1c5b47581521e373d6d706343de7fc98351c33a3d29df7da140c1708",
+   "commit": "2e985afbd06a581582dcb261c0b179fbd0af5bc8",
    "updated": "2026-12-29"
   },
   {
@@ -2965,9 +2965,9 @@
     "pimoroni"
    ],
    "image": "image.png",
-   "version": "0.1.0",
-   "hash": "3be61a3588d6fa3e298b73cd916ccfa484f64ae2563981eaa9c445b15519893c",
-   "commit": "b273800bdb039e9d6ce109a04c5ade2bc46c2498",
+   "version": "0.1.1",
+   "hash": "fca873f347197556a4c5b696daa49c79288f6cfd2016327735e9bc6d6dd722a1",
+   "commit": "2e985afbd06a581582dcb261c0b179fbd0af5bc8",
    "updated": "2026-12-29"
   },
   {
